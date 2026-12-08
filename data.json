@@ -57098,5 +57098,397 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "634d91c5b00f8f99539cc3f9390a4bff",
+        "timestamp": "2026-12-08T09:32:25.234181",
+        "title": "REAP Recycled Plastic Bottle Greenhouse",
+        "sources": [
+            "https://reapscotland.org.uk/wp-content/uploads/2011/04/Plastic_Bottle_Greenhouse_Instructions.pdf",
+            "https://reapscotland.org.uk/",
+            "https://ayearinacampervanwithtwoteenagerssnowwhiteandalab.wordpress.com/2014/11/05/plastic-bottle-greenhouse/"
+        ],
+        "summary": "A community-led initiative in Keith, Scotland, that constructs greenhouses using recycled plastic bottles to provide thermal insulation for vegetable cultivation while educating the community on waste reduction and the circular economy.",
+        "category": [
+            "Sustainability",
+            "Agriculture",
+            "Waste Management",
+            "Education"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Scotland",
+            "region": "Keith",
+            "lat": 57.5427292,
+            "lon": -2.9523291
+        },
+        "process": {
+            "how_it_works": "The greenhouse uses stacked plastic bottles to create translucent, insulating walls. The air trapped inside the bottles provides a thermal barrier against the cold Scottish climate, while the structure itself is built from low-cost, recycled materials.",
+            "materials_used": [
+                "1,500 two-liter plastic bottles",
+                "2x2 timber",
+                "bamboo canes"
+            ],
+            "step_by_step": [
+                "Collect approximately 1,500 two-liter plastic bottles from the community.",
+                "Construct a sturdy 8ft x 6ft rectangular frame using 2x2 timber.",
+                "Cut the bottoms off each plastic bottle.",
+                "Thread the bottles onto bamboo canes, stacking them into columns so they nest into one another.",
+                "Secure the bamboo columns vertically into the wooden frame to form the walls and roof."
+            ]
+        },
+        "impact": {
+            "problem_solved": "High cost of greenhouse infrastructure and plastic waste accumulation in rural areas.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "easy"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "fire hazard"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The project involves using inert recycled PET bottles and standard timber frames. The primary risks are minor physical hazards such as cuts from plastic or splinters from wood during construction. While the materials are flammable, the risk is typical for outdoor garden structures and does not pose a significant threat to the community or environment."
+        },
+        "priority_score": 52,
+        "hidden_gem": true,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_conversion",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "cultivation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "prevention_reduction",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "reuse_circularity",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "d231aa5d93da6b322f10da356e06499e",
+        "timestamp": "2026-12-08T09:32:41.657313",
+        "title": "Gleann na Bearu Upcycled Plastic Bottle Greenhouse",
+        "sources": [
+            "https://www.youthworkireland.ie",
+            "https://www.carlow.ie/wp-content/uploads/2018/05/Pride-of-Place-Winners-2017.pdf",
+            "https://greensideup.ie/how-to-build-a-plastic-bottle-greenhouse/",
+            "https://www.antaisce.org",
+            "https://www.carlow.ie"
+        ],
+        "summary": "A community-led project in County Carlow that constructed a functional greenhouse using 2,000 upcycled plastic bottles and repurposed materials, providing a year-round growing space while addressing financial barriers to infrastructure.",
+        "category": [
+            "Sustainability",
+            "Upcycling",
+            "Community Development",
+            "Waste Management"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Ireland",
+            "region": "County Carlow",
+            "lat": 52.6906096,
+            "lon": -6.8249424
+        },
+        "process": {
+            "how_it_works": "The structure uses thousands of plastic bottles threaded onto bamboo poles to create insulating, light-permeable walls, finished with a roof made from repurposed polytunnel plastic.",
+            "materials_used": [
+                "Plastic bottles",
+                "Bamboo poles",
+                "Repurposed polytunnel plastic",
+                "Timber frame"
+            ],
+            "step_by_step": [
+                "Collect approximately 2,000 plastic bottles over several months through community donation",
+                "Clean and prepare the bottles for construction",
+                "Adapt a design pamphlet from An Taisce to suit the specific dimensions of the garden space",
+                "Thread the bottles onto bamboo poles to create vertical wall segments",
+                "Secure the bottle-poles into a frame and install the repurposed polytunnel plastic for the roof"
+            ]
+        },
+        "impact": {
+            "problem_solved": "High cost of garden infrastructure and local plastic waste accumulation",
+            "scale": "low"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 3,
+            "risk_type": [
+                "fire hazard",
+                "safety gear"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The project uses a large volume of combustible materials, specifically PET plastic bottles and bamboo, which pose a fire hazard if exposed to open flames. While structurally innovative, DIY upcycled buildings require monitoring for structural integrity against wind loads in rural environments. Standard safety gear is recommended during maintenance to handle potentially sharp plastic or splintering bamboo."
+        },
+        "priority_score": 30,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "adaptation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "8aba46d4a70bc8036df4df88c42c45dd",
+        "timestamp": "2026-12-08T09:33:07.069032",
+        "title": "Bottle Brick Construction for Durable Housing and Greenhouses",
+        "sources": [
+            "https://www.architectureanddesign.com.au/news/plastic-bottle-house-sets-sustainable-precedent-in",
+            "https://www.bbc.com/news/world-africa-14722179",
+            "https://www.researchgate.net/publication/306014498_Application_of_plastic_bottle_as_a_wall_structure_for_green_house",
+            "https://www.aljazeera.com/features/2011/12/13/nigerias-plastic-bottle-house"
+        ],
+        "summary": "A rural initiative in Nigeria led by the Developmental Association for Renewable Energies (DARE) that repurposes sand-filled plastic bottles as bricks to create durable, earthquake-resistant, and thermally insulated buildings, including greenhouses and residential homes.",
+        "category": [
+            "Sustainable Construction",
+            "Waste Management",
+            "Agriculture",
+            "Climate Adaptation"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "Nigeria",
+            "region": "Yelwa Village",
+            "lat": 9.9832856,
+            "lon": 8.8833315
+        },
+        "process": {
+            "how_it_works": "Plastic bottles are repurposed as thermal mass units by filling them with sand. When stacked and bound, they create thick walls that provide natural insulation and high structural integrity.",
+            "materials_used": [
+                "Plastic bottles",
+                "Dry sand",
+                "Mud",
+                "Cement mortar"
+            ],
+            "step_by_step": [
+                "Collect discarded plastic bottles.",
+                "Fill each bottle with dry sand and compact it to ensure solidity.",
+                "Stack the sand-filled bottles horizontally on their sides.",
+                "Bind the bottles together using a mixture of mud and cement mortar.",
+                "Apply external plastering to finish and protect the structure."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Addresses plastic waste pollution, high costs of traditional building materials, and the need for climate-controlled agricultural environments in extreme heat.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "easy"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "fire hazard"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "This innovation utilizes inert materials like sand and recycled plastic for construction. While plastic is inherently flammable, the sand filling and cement/mud mortar encasement significantly minimize fire risks. The structural integrity is reported to be high, and the project provides environmental benefits without utilizing hazardous chemicals or high-energy processes."
+        },
+        "priority_score": 52,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "adaptation",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category",
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category",
+                    "narrative",
+                    "process",
+                    "title"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_conversion",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "habitable_shelter",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
