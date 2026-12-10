@@ -57490,5 +57490,590 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "9c0d9d22e30d8620450bb23f25316b92",
+        "timestamp": "2026-12-10T12:38:32.182492",
+        "title": "Bamboo Wheelchairs for Rugged Terrain",
+        "sources": [
+            "https://www.africanews.com/2026/08/07/lightweight-bamboo-wheelchairs-helping-kenyan-children-with-disabilities/",
+            "https://www.kyaningamobility.org/",
+            "https://kyaningamobility.org/",
+            "https://www.youtube.com/watch?v=U4tMhcNAO88",
+            "https://bethanykids.org/"
+        ],
+        "summary": "Kyaninga Mobility and BethanyKids utilize locally grown Oldeania alpina bamboo to manufacture lightweight, high-performance wheelchair frames tailored for the unpaved and rugged terrains of East Africa. This initiative combines sustainable materials with local craftsmanship to provide affordable, repairable assistive technology.",
+        "category": [
+            "Assistive Technology",
+            "Sustainable Design",
+            "Social Entrepreneurship",
+            "Healthcare"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "Uganda, Kenya",
+            "region": "East Africa",
+            "lat": null,
+            "lon": null
+        },
+        "process": {
+            "how_it_works": "The innovation leverages the natural high strength-to-weight ratio and shock-absorbing properties of bamboo to create a wheelchair chassis that is more durable and comfortable on rough ground than traditional steel models.",
+            "materials_used": [
+                "Oldeania alpina bamboo",
+                "Bicycle wheels",
+                "Locally sourced bearings",
+                "Lamination adhesives",
+                "Jigs for assembly"
+            ],
+            "step_by_step": [
+                "Cultivation of Oldeania alpina bamboo by local farmers",
+                "Harvesting and preparation of the raw bamboo",
+                "Lamination and assembly of the bamboo frame using specialized jigs",
+                "Integration of standard bicycle wheels and bearings into the bamboo chassis",
+                "Final assembly and quality testing for rugged terrain use"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Addresses the high cost and fragility of imported steel wheelchairs which are often unsuitable for unpaved roads and difficult to repair locally.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Safety"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The innovation primarily involves sustainable woodworking and assembly techniques. The risks are minimal and limited to standard mechanical safety and structural integrity of the mobility device. There are no significant chemical, explosive, or high-energy hazards involved in the manufacturing process."
+        },
+        "priority_score": 42,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "accessibility",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "social_inclusion_accessibility",
+                "node_id": "assistive_solutions",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "medical_tools",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "cultivation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "health_screening",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "urban_community_systems",
+                "node_id": "local_mobility",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "mobility_need",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "prototyping",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "rehabilitation_support",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "repair_maintenance",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "5e21a363d83c7d5b514b3ca04c158114",
+        "timestamp": "2026-12-10T12:38:49.172071",
+        "title": "Rwanda Plastic Chair Wheelchair",
+        "sources": [
+            "https://www.designboom.com/design/josep-mora-and-clara-romani-rwanda-wheelchair/",
+            "https://www.designboom.com/design/josep-mora-clara-romani-plastic-chair-wheelchair/",
+            "https://inhabitat.com/simple-wheelchairs-made-from-reused-plastic-chairs-help-injured-people-in-rwanda/",
+            "https://www.behance.net/gallery/138133/Rwanda-Wheelchair"
+        ],
+        "summary": "Designers Josep Mora and Clara Romaní developed a method in Rwanda to create affordable, durable wheelchairs by mounting mass-produced plastic patio chairs onto custom or salvaged metal frames equipped with bicycle wheels.",
+        "category": [
+            "Assistive Technology",
+            "Upcycling",
+            "Healthcare",
+            "Industrial Design"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "Rwanda",
+            "region": "East Africa",
+            "lat": 8.9965187,
+            "lon": 38.7780476
+        },
+        "process": {
+            "how_it_works": "The method leverages the ergonomic design and weather-resistant properties of ubiquitous plastic furniture to replace expensive, specialized wheelchair seating. These chairs are integrated into a mobile chassis built from local materials.",
+            "materials_used": [
+                "Plastic patio chairs",
+                "Metal frames",
+                "Bicycle wheels",
+                "Fasteners"
+            ],
+            "step_by_step": [
+                "Obtain a standard, mass-produced plastic patio chair.",
+                "Construct a metal frame or salvage one from existing scrap.",
+                "Modify the frame to accommodate the dimensions of the plastic chair.",
+                "Affix the chair securely to the metal base.",
+                "Attach standard bicycle wheels to the frame for movement.",
+                "Finalize assembly in a local workshop for user customization."
+            ]
+        },
+        "impact": {
+            "problem_solved": "High manufacturing costs and lack of availability for mobility aids in resource-limited environments.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "easy"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "Mechanical Failure",
+                "Safety Gear"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The primary risk is the structural integrity of the plastic chair when repurposed for a mobility device. Plastic chairs are designed for static loads and may suffer from material fatigue or UV-induced brittleness, leading to potential failure during use. Additionally, local fabrication involving metalwork requires basic safety gear such as eye protection and gloves."
+        },
+        "priority_score": 60,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "accessibility",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "social_inclusion_accessibility",
+                "node_id": "assistive_solutions",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "medical_tools",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "fabrication",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "urban_community_systems",
+                "node_id": "local_mobility",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "mobility_need",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "rehabilitation_support",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "e25d154d02db72492e4741a2aeb4dddd",
+        "timestamp": "2026-12-10T12:39:06.319134",
+        "title": "Whirlwind RoughRider",
+        "sources": [
+            "https://hesperian.org/wp-content/uploads/pdf/en_dvc_2009/en_dvc_2009_ch64.pdf",
+            "https://whirlwindwheelchair.org/roughrider/",
+            "https://whirlwindwheelchair.org/",
+            "https://en.wikipedia.org/wiki/RoughRider_wheelchair"
+        ],
+        "summary": "A rugged, low-cost wheelchair designed for off-road use in developing countries, specifically engineered to be manufactured and repaired in small local metalworking shops using common bicycle parts and steel tubing.",
+        "category": [
+            "Mobility",
+            "Healthcare",
+            "Appropriate Technology",
+            "Assistive Technology"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Global",
+            "region": "Developing countries",
+            "lat": null,
+            "lon": null
+        },
+        "process": {
+            "how_it_works": "The chair utilizes a long wheelbase and wide front casters to provide stability on uneven terrain, while the frame is constructed from standard materials that allow for maintenance by local bicycle mechanics or blacksmiths.",
+            "materials_used": [
+                "thin-wall steel tubing",
+                "mountain bike tires",
+                "lawnmower wheels",
+                "solid rubber",
+                "standard hardware"
+            ],
+            "step_by_step": [
+                "Source thin-wall steel tubing from local urban centers",
+                "Fabricate the frame in small metalworking shops using basic welding and bending equipment",
+                "Install wide front casters made from repurposed lawnmower wheels or solid rubber",
+                "Equip the frame with standard mountain bike tires and common hardware for easy replacement",
+                "Assemble the long wheelbase structure to ensure stability on rough ground"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of durable, affordable, and repairable mobility aids for people in developing countries with harsh environmental conditions.",
+            "scale": "high"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "safety gear"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The Whirlwind RoughRider is a mechanical mobility device using standard metalworking techniques. The primary risks are associated with the manufacturing process, specifically the need for standard safety gear during welding and metal bending. The product itself does not involve hazardous chemicals, high energy, or significant environmental risks, and is designed to improve safety for users in rugged conditions."
+        },
+        "priority_score": 58,
+        "hidden_gem": true,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "urban_community_systems",
+                "node_id": "local_mobility",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category",
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "mobility_need",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category",
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "mobility_outcome",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "mobility_tools",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "fabrication",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "repair_maintenance",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "accessibility",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "adaptation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "social_inclusion_accessibility",
+                "node_id": "assistive_solutions",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "medical_tools",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "productive_assets",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "rehabilitation_support",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
