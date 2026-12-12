@@ -58075,5 +58075,436 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "62edc78e3adb30ad9362be6eacdaef70",
+        "timestamp": "2026-12-12T13:26:04.042029",
+        "title": "SMATI Turtle 1 and Suame Magazine Metal Casting",
+        "sources": [
+            "https://www.theguardian.com/world/2013/feb/25/ghana-turtle-car-suame-magazine",
+            "https://kpakpakpa.com/spotlight/suame-magazine-land-of-the-artisanal-engineers/",
+            "https://en.wikipedia.org/wiki/Suame_Magazine,_Kumasi",
+            "https://openair.africa/skills-development-and-innovation-at-suame-magazine-ghana/",
+            "https://www.bbc.com/news/world-africa-21443422"
+        ],
+        "summary": "Artisans in the Suame Magazine industrial cluster in Ghana developed the SMATI Turtle 1, a robust vehicle built for African terrain using recycled scrap metal. The cluster also utilizes innovative sand-casting techniques to manufacture high-precision engine components and agricultural machinery from scrap aluminum and iron.",
+        "category": [
+            "Automotive Engineering",
+            "Metalworking",
+            "Recycling",
+            "Manufacturing"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Ghana",
+            "region": "Kumasi",
+            "lat": 6.6985605,
+            "lon": -1.6233086
+        },
+        "process": {
+            "how_it_works": "The process involves melting down scrap metals in localized foundries and using sand-casting to create specific molds for engine parts. Vehicles are assembled using modular engineering principles adapted for resource-constrained environments.",
+            "materials_used": [
+                "Recycled scrap metal",
+                "Scrap aluminum",
+                "Scrap iron",
+                "Improvised tools",
+                "Sand molds"
+            ],
+            "step_by_step": [
+                "Collection of scrap metal from discarded machinery and vehicles",
+                "Sorting and melting of aluminum and iron in foundries",
+                "Creation of precision engine and machinery molds using sand-casting",
+                "Pouring molten metal into molds to create new components",
+                "Assembly of the SMATI Turtle 1 vehicle using improvised tools and locally cast parts"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Provides affordable, rugged transportation for African terrain and reduces dependency on expensive imported engine components and agricultural machinery.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "traditional",
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 8,
+            "risk_type": [
+                "fire hazard",
+                "explosion",
+                "toxic fumes",
+                "environmental hazard",
+                "physical injury"
+            ],
+            "safety_level": "low",
+            "needs_intervention": true,
+            "explanation": "The innovation involves high-temperature metal casting (aluminum and iron) in an informal, 'bottom-up' industrial setting. Using improvised tools and recycled scrap metal without formal industrial safety protocols poses significant risks of steam explosions from moisture in molds, fire hazards from molten metal, and chronic respiratory issues from toxic fumes and silica dust. The lack of standardized safety gear and environmental controls in a resource-constrained cluster necessitates intervention to implement basic occupational health and safety standards."
+        },
+        "priority_score": 66,
+        "hidden_gem": true,
+        "critical_flag": true,
+        "pathway_matches": [
+            {
+                "domain_id": "water_management",
+                "node_id": "water_reuse",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "adaptation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "collection",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "productive_assets",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "referral_logistics",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "sorting_recovery",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "88e46a12cf8cd7970066c4d008700339",
+        "timestamp": "2026-12-12T13:26:27.090981",
+        "title": "Jua Kali Recycled Aluminum Sand-Casting and Tooling",
+        "sources": [
+            "https://www.youtube.com/watch?v=3M_QW_vX8S0",
+            "https://www.autodesk.com/redshift/manufacturing-jobs-kenya/",
+            "https://hardwarethings.org/the-new-jua-kali/",
+            "https://banana-box.com/blogs/news/sand-casting-from-recycled-metal-the-jua-kali-craftsmen-of-nairobi",
+            "https://www.aljazeera.com/economy/2019/11/14/kenyas-jua-kali-artisans-the-backbone-of-the-economy",
+            "https://www.bbc.com/news/world-africa-49330310"
+        ],
+        "summary": "Artisans in Nairobi's Jua Kali sector utilize a fully recycled sand-casting process to transform scrap aluminum from engine blocks and household waste into industrial and artistic goods. The sector is notable for its self-sufficiency, with artisans engineering their own CNC machinery, welding equipment, and furnaces from salvaged parts to bypass the lack of formal industrial infrastructure.",
+        "category": [
+            "Recycling",
+            "Manufacturing",
+            "Mechanical Engineering",
+            "Upcycling"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Kenya",
+            "region": "Nairobi",
+            "lat": -1.302398,
+            "lon": 36.8288509
+        },
+        "process": {
+            "how_it_works": "Scrap aluminum is collected and melted in custom-built furnaces. The molten metal is then poured into sand molds to create specific components or finished products. This is supported by locally manufactured tools like CNC pipe benders and welding machines made from salvaged components.",
+            "materials_used": [
+                "Scrap aluminum",
+                "Discarded engine blocks",
+                "Household waste",
+                "Salvaged electronic parts",
+                "Sand",
+                "Scrap metal for furnaces"
+            ],
+            "step_by_step": [
+                "Collection of scrap aluminum and engine blocks from waste streams",
+                "Construction of specialized furnaces and welding machines using salvaged industrial parts",
+                "Melting of the aluminum scrap at high temperatures",
+                "Preparation of sand molds based on product prototypes (e.g., wheelbarrow parts, sculptures)",
+                "Casting the molten aluminum into the prepared molds",
+                "Finishing and assembly of the cast parts into final products or machinery"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Provides affordable industrial tools and household goods while managing metal waste in the absence of formal manufacturing infrastructure.",
+            "scale": "high"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "traditional",
+                "self-taught",
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 8,
+            "risk_type": [
+                "fire hazard",
+                "explosion",
+                "toxic fumes",
+                "electrical hazard"
+            ],
+            "safety_level": "low",
+            "needs_intervention": true,
+            "explanation": "The informal 'Jua Kali' sector utilizes grassroots engineering with salvaged parts to create high-energy equipment like furnaces and welding machines. Melting scrap aluminum in DIY furnaces poses significant risks of steam explosions from moisture in molds, toxic metal fume inhalation, and fire hazards due to lack of standardized thermal insulation or safety controls. Additionally, the development of gas cylinder vending machines without formal pressure-testing infrastructure presents a severe public safety risk."
+        },
+        "priority_score": 82,
+        "hidden_gem": true,
+        "critical_flag": true,
+        "pathway_matches": [
+            {
+                "domain_id": "water_management",
+                "node_id": "water_reuse",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "productive_assets",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "collection",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "prototyping",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "6718cd64b1dcf18872f6aebb8fdd9eb8",
+        "timestamp": "2026-12-12T13:26:47.303169",
+        "title": "Mobile Waste-Oil-Fueled Melting Units",
+        "sources": [
+            "https://www.ijsret.com/wp-content/uploads/2024/04/IJSRET_V10_issue2_213.pdf",
+            "https://www.researchgate.net/publication/326442654_Development_of_a_Waste_Oil_Fired_Crucible_Furnace",
+            "https://www.researchgate.net/publication/397570616_Design_and_Fabrication_of_a_Mobile_Furnace_Fueled_by_Waste_Motor_Oil"
+        ],
+        "summary": "A collaborative innovation between Nigerian researchers and artisans featuring a mobile furnace that utilizes discarded motor oil as fuel. The unit uses a syphon nozzle for atomization and locally sourced refractory materials to melt aluminum and bronze, offering a low-cost, sustainable alternative to charcoal or gas.",
+        "category": [
+            "Waste Management",
+            "Manufacturing",
+            "Sustainable Energy"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "Nigeria",
+            "region": "West Africa",
+            "lat": 9.042019,
+            "lon": 7.5251345
+        },
+        "process": {
+            "how_it_works": "The furnace operates by atomizing discarded motor oil through a syphon nozzle, which creates a high-temperature flame when ignited. This heat is contained within a mobile chamber lined with local refractory materials to melt non-ferrous metals.",
+            "materials_used": [
+                "Discarded motor oil",
+                "Clay",
+                "Cement",
+                "Plaster of Paris",
+                "Syphon nozzle",
+                "Metal scrap for furnace body"
+            ],
+            "step_by_step": [
+                "Collect and filter discarded motor oil from mechanical workshops",
+                "Mix clay, cement, and plaster of Paris to create a heat-resistant refractory lining",
+                "Construct a mobile metal furnace casing and line it with the refractory composite",
+                "Install a syphon nozzle system for fuel delivery and atomization",
+                "Connect an air blower to facilitate the combustion of the atomized oil",
+                "Load aluminum or bronze scrap into the crucible for melting"
+            ]
+        },
+        "impact": {
+            "problem_solved": "High operational costs of charcoal/gas and environmental hazards caused by improper disposal of waste motor oil.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "formal_education",
+                "traditional",
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 8,
+            "risk_type": [
+                "fire",
+                "explosion",
+                "toxic",
+                "environment"
+            ],
+            "safety_level": "low",
+            "needs_intervention": true,
+            "explanation": "The combustion of waste motor oil without industrial-grade filtration releases heavy metals, dioxins, and other toxic particulates into the air, posing severe health risks to operators and the environment. Additionally, the use of pressurized fuel systems and DIY refractory materials in an informal, mobile setting creates significant risks for accidental fires, explosions, and structural failure of the furnace during high-temperature metal melting."
+        },
+        "priority_score": 66,
+        "hidden_gem": false,
+        "critical_flag": true,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "fabrication",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "logistics",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "water_management",
+                "node_id": "water_purification",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
