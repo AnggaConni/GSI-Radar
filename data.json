@@ -58963,5 +58963,391 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "bb267bc2864d3f8854c74997aaf3dd10",
+        "timestamp": "2026-12-18T03:42:36.880116",
+        "title": "The Boy Who Harnessed the Wind (William Kamkwamba's Wind Turbine)",
+        "sources": [
+            "https://en.wikipedia.org/wiki/William_Kamkwamba",
+            "https://movingwindmills.org/about/",
+            "http://williamkamkwamba.com/",
+            "https://www.ted.com/talks/william_kamkwamba_how_i_harnessed_the_wind",
+            "https://www.britannica.com/biography/William-Kamkwamba"
+        ],
+        "summary": "At age 14, William Kamkwamba built a functional wind turbine from scrap materials in rural Malawi to provide electricity and irrigation for his family and village during a severe famine.",
+        "category": [
+            "Renewable Energy",
+            "Appropriate Technology",
+            "Sustainable Agriculture"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Malawi",
+            "region": "Wimbe",
+            "lat": -12.9853902,
+            "lon": 33.6923324
+        },
+        "process": {
+            "how_it_works": "The turbine converts kinetic wind energy into mechanical energy through a tractor fan, which is then converted into electricity via a bicycle dynamo to power small electronics and lights.",
+            "materials_used": [
+                "bicycle frame",
+                "tractor fan",
+                "old shock absorber",
+                "blue gum trees",
+                "bicycle dynamo"
+            ],
+            "step_by_step": [
+                "Studied physics principles from a library book titled 'Using Energy'.",
+                "Scavenged scrap materials from local yards and junkyards.",
+                "Built a 5-meter-tall tower using blue gum trees.",
+                "Assembled a turbine using a bicycle frame and a tractor fan as blades.",
+                "Connected the turbine to a dynamo to generate electricity for light bulbs and radios.",
+                "Expanded the system to include solar-powered pumps for agricultural irrigation."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of access to electricity and agricultural failure due to drought/famine.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "Physical hazard",
+                "Electrical hazard"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The innovation uses improvised materials for structural and electrical components. Potential risks include structural failure of the 5-meter tower and electrical shorts from uninsulated wiring. However, the low-voltage nature of the system and the successful historical implementation suggest the risks were manageable with basic caution, though modern safety standards would require better structural reinforcement and circuit protection."
+        },
+        "priority_score": 50,
+        "hidden_gem": true,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "productive_energy_use",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "water_for_agriculture",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "bb968d96b115f7fd58e374e589455b8f",
+        "timestamp": "2026-12-18T03:42:54.355449",
+        "title": "Nicanor Cordero's Homemade Micro-Hydroelectric Power Plant",
+        "sources": [
+            "https://www.youtube.com/watch?v=Xh0-9_mS_74",
+            "https://www.youtube.com/watch?v=XZY6F5wXuyk",
+            "https://www.youtube.com/watch?v=cNSm8QlvOLU",
+            "https://www.youtube.com/watch?v=R0oFnk17zbE",
+            "https://www.gmanetwork.com/news/lifestyle/content/830601/farmer-in-negros-oriental-builds-own-hydroelectric-power-plant-from-scrap/story/"
+        ],
+        "summary": "Since 1984, a self-taught farmer in Negros Oriental has provided free electricity to his remote community using a micro-hydroelectric plant built from scrap metal and old tires. Despite having no formal engineering background, his system generates continuous 220V power from a local irrigation canal.",
+        "category": [
+            "Renewable Energy",
+            "Grassroots Engineering",
+            "Sustainability"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Philippines",
+            "region": "Negros Oriental",
+            "lat": 9.75,
+            "lon": 123.0
+        },
+        "process": {
+            "how_it_works": "The system harnesses the flow of an irrigation canal to spin a turbine fabricated from scrap materials, which drives a generator to produce continuous 220V electricity.",
+            "materials_used": [
+                "Scrap metal",
+                "Old truck tires",
+                "Junk shop parts",
+                "Irrigation canal"
+            ],
+            "step_by_step": [
+                "Identify a consistent water source with sufficient flow, such as an irrigation canal.",
+                "Fabricate a turbine wheel using scrap metal and old truck tires to catch the water flow.",
+                "Assemble a generator unit using salvaged components from junk shops.",
+                "Connect the turbine to the generator to convert mechanical rotation into electrical energy.",
+                "Establish a wiring network to distribute 220V power to nearby homes."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of access to the national power grid and high costs of electricity in remote mountainous regions.",
+            "scale": "low"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "hard"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 6,
+            "risk_type": [
+                "Electrical hazard",
+                "Mechanical failure",
+                "Environmental hazard"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": true,
+            "explanation": "While the system has been operational for 40 years, generating 220V power using scrap metal and old tires presents inherent risks of electrocution, short circuits, and fire. The lack of formal engineering oversight and the proximity to an active volcano (Mount Kanlaon) increase the potential for catastrophic failure during seismic events or due to material fatigue. Professional safety inspections and electrical grounding upgrades are recommended."
+        },
+        "priority_score": 36,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "productive_energy_use",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "water_for_agriculture",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "f55c27c059b8ecc75af8bdbf0ef76cd6",
+        "timestamp": "2026-12-18T03:43:10.144783",
+        "title": "Sitio Lobo Community-Managed Micro-Hydropower System",
+        "sources": [
+            "https://www.mongabay.com/2025/02/in-remote-philippine-villages-micro-hydro-alternatives-power-indigenous-homes/",
+            "https://www.seacology.org/project/philippines-sitio-lobo/",
+            "https://www.seacology.org/project/sitio-lobo-philippines/"
+        ],
+        "summary": "A community-led renewable energy project in the remote Tiruray mountains that utilizes a micro-hydropower generator to provide clean, sustainable electricity to 80 households, replacing costly gas generators and traditional wood-fired cooking.",
+        "category": [
+            "Renewable Energy",
+            "Rural Electrification",
+            "Community Development"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Philippines",
+            "region": "Tiruray mountains",
+            "lat": null,
+            "lon": null
+        },
+        "process": {
+            "how_it_works": "The system harnesses the kinetic energy from the flow of a nearby river to spin a turbine, which generates electricity that is then distributed to the village households.",
+            "materials_used": [
+                "Micro-hydropower generator",
+                "River water",
+                "Electrical distribution wiring",
+                "Electric rice cookers",
+                "Lighting fixtures",
+                "Radios"
+            ],
+            "step_by_step": [
+                "Identify a consistent river source within the Tiruray mountains.",
+                "Secure funding and support through organizations like Seacology.",
+                "Form the Lubo Renewable Energy and Community Development Association (LURECDA) for local management.",
+                "Install the micro-hydropower generator and infrastructure.",
+                "Connect 80 local households to the newly created power grid.",
+                "Transition community appliances from biomass and gas to electric power."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Eliminated high costs of gas generators, reduced indoor air pollution from wood-fired cooking, and provided reliable lighting and power to a remote area.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "medium",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 3,
+            "risk_type": [
+                "Electrical",
+                "Structural"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "Micro-hydropower is generally a low-risk renewable energy source. The primary risks are related to electrical distribution safety and the structural integrity of the river-based infrastructure. It significantly reduces existing risks from wood-fired cooking and gas generators, though community-managed 'homemade' infrastructure requires ongoing maintenance to ensure long-term safety."
+        },
+        "priority_score": 46,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "market_access",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "productive_energy_use",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "water_management",
+                "node_id": "water_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
