@@ -59349,5 +59349,484 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "d569304e062f64c26252eb4101919107",
+        "timestamp": "2026-12-21T03:42:55.428485",
+        "title": "William Kamkwamba's Scrap Metal Wind Turbine",
+        "sources": [
+            "https://williamkamkwamba.typepad.com/",
+            "https://www.ted.com/talks/william_kamkwamba_how_i_harnessed_the_wind",
+            "https://movingwindmills.org/"
+        ],
+        "summary": "In response to a severe famine in Malawi, teenager William Kamkwamba constructed a functional wind turbine using scavenged scrapyard materials to provide electricity and later solar-powered irrigation for his village.",
+        "category": [
+            "Renewable Energy",
+            "Mechanical Engineering",
+            "Sustainable Agriculture"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Malawi",
+            "region": "Wimbe",
+            "lat": -12.9853902,
+            "lon": 33.6923324
+        },
+        "process": {
+            "how_it_works": "The turbine uses wind energy to spin a rotor made of PVC blades, which rotates a bicycle dynamo to generate electricity that is then stored in a car battery.",
+            "materials_used": [
+                "Tractor fan",
+                "Shock absorbers",
+                "PVC pipes",
+                "Bicycle frame",
+                "Bicycle dynamo",
+                "Scrap metal",
+                "Wood"
+            ],
+            "step_by_step": [
+                "Scavenge mechanical components from local scrapyards.",
+                "Heat and flatten PVC pipes to craft aerodynamic turbine blades.",
+                "Attach the blades to a tractor fan to create the rotor.",
+                "Mount the rotor onto a bicycle frame, utilizing the chain and gears to increase rotation speed.",
+                "Connect the bicycle dynamo to the gear system to convert mechanical energy into electricity.",
+                "Construct a tall wooden tripod tower to elevate the turbine into the wind stream.",
+                "Wire the system to a car battery for storage and use in lighting and charging."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of access to electricity and reliable water for irrigation in rural, famine-stricken areas.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 5,
+            "risk_type": [
+                "mechanical",
+                "electrical",
+                "safety gear"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The innovation involves DIY mechanical engineering and electrical generation using scavenged scrap metal. Key risks include structural failure of the makeshift tower, mechanical injury from high-speed rotating blades (tractor fan), and potential electrical shorts or shocks from uncertified wiring. While the project is a successful grassroots energy solution, the lack of formal safety gear during construction and the use of non-standardized components present inherent physical hazards.",
+            "risk_score_rationale": "The score reflects the combination of mechanical moving parts and electricity in a grassroots setting, though the low-voltage DC output limits the severity of electrical hazards."
+        },
+        "priority_score": 54,
+        "hidden_gem": true,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_storage",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "productive_energy_use",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "water_for_agriculture",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "84d708af2130fa51bcfbaaa7a4a89f5d",
+        "timestamp": "2026-12-21T03:43:16.719768",
+        "title": "Agbogbloshie Makerspace Platform (AMP)",
+        "sources": [
+            "https://unfccc.int/climate-action/momentum-for-change/ict-solutions/agbogbloshie-makerspace-platform",
+            "https://www.archdaily.com/791834/agbogbloshie-makerspace-platform-wins-2016-seeds-award",
+            "https://qamp.net/"
+        ],
+        "summary": "A collaborative project in Accra, Ghana, that transforms e-waste sites into innovation hubs by pairing informal scrap dealers with STEAM professionals to co-design tools and modular workspaces for safe material recovery.",
+        "category": [
+            "E-waste Management",
+            "Circular Economy",
+            "Sustainable Manufacturing",
+            "Social Innovation"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Ghana",
+            "region": "Accra",
+            "lat": 5.5571096,
+            "lon": -0.2012376
+        },
+        "process": {
+            "how_it_works": "The platform functions as an open-air manufactory where informal workers and technical experts collaborate to build modular kiosks and specialized tools that facilitate metal extraction without toxic burning.",
+            "materials_used": [
+                "Recycled steel",
+                "E-waste",
+                "Scrap metal",
+                "Jerry cans",
+                "Electronic components"
+            ],
+            "step_by_step": [
+                "Connect informal scrap dealers with STEAM (Science, Technology, Engineering, Arts, and Mathematics) professionals.",
+                "Identify specific challenges in the scrapyard, such as the toxic burning of cables.",
+                "Co-design and prototype tools like copper shredders and 'jerry can computers' using recovered materials.",
+                "Construct 'spacecraft' modular kiosks from prefabricated recycled steel to serve as mobile workshops.",
+                "Deploy these modular units to create a decentralized network of micro-industrial hubs."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Reduces toxic environmental pollution caused by burning e-waste and improves the economic livelihoods of informal workers through safer, more efficient recycling techniques.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "formal_education",
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "toxic",
+                "safety gear",
+                "environment"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The initiative is a safety intervention in itself, aimed at replacing the highly toxic practice of burning cables with mechanical shredding. However, the handling of e-waste still involves exposure to heavy metals (lead, mercury) and physical hazards from scrap metal. While the risk is significantly lower than traditional methods in the area, it remains a grassroots industrial operation requiring consistent use of personal protective equipment and waste management protocols."
+        },
+        "priority_score": 50,
+        "hidden_gem": true,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "productive_assets",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "peace_community_resilience",
+                "node_id": "collective_problem_solving",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "finance_social_innovation",
+                "node_id": "community_resilience",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "fabrication",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "income_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "urban_community_systems",
+                "node_id": "local_mobility",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "governance_public_services",
+                "node_id": "participatory_governance",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "prototyping",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "climate_adaptation_disaster_resilience",
+                "node_id": "recovery_resilience",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "rehabilitation_support",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "reuse_circularity",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "sorting_recovery",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "84863fe9174cef88178901bacfc20827",
+        "timestamp": "2026-12-21T03:43:34.016770",
+        "title": "Low-cost Multi-purpose Agricultural Tool",
+        "sources": [
+            "https://www.pallesrujana.org",
+            "https://www.thebetterindia.com",
+            "https://www.telanganatoday.com"
+        ],
+        "summary": "Ashok Gorre developed a four-in-one agricultural tool using scrap materials to help small-scale farmers perform reaping, collecting, segregating, and handling of paddy at a fraction of the cost of industrial machinery.",
+        "category": [
+            "Agriculture",
+            "Frugal Innovation",
+            "Mechanical Engineering"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "India",
+            "region": "Suryapet, Telangana",
+            "lat": 17.0800139,
+            "lon": 79.792533
+        },
+        "process": {
+            "how_it_works": "The device utilizes a frame made of scrap metal and bicycle wheels to provide a mobile platform that integrates multiple harvesting functions, reducing manual labor through mechanical leverage.",
+            "materials_used": [
+                "Scrap iron rods",
+                "Old bicycle wheels",
+                "Discarded bolts"
+            ],
+            "step_by_step": [
+                "Identify the specific labor-intensive tasks in paddy farming (reaping, collecting, segregating)",
+                "Source scrap metal and bicycle parts from local waste streams",
+                "Collaborate with local welding workshops to fabricate the tool frame",
+                "Assemble the components into a multi-functional unit capable of handling paddy",
+                "Deploy the tool to local small-scale farmers for field testing and use"
+            ]
+        },
+        "impact": {
+            "problem_solved": "High cost of industrial agricultural machinery and labor shortages for small-scale farmers.",
+            "scale": "low"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "Mechanical Safety",
+                "Physical Injury"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": true,
+            "explanation": "While the innovation is commendable for its resourcefulness, the use of scrap metal and manual welding to create tools for reaping and handling paddy involves sharp blades and moving parts. Without standardized safety guards or structural integrity testing, there is a moderate risk of mechanical failure or physical injury to the operators."
+        },
+        "priority_score": 34,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "cultivation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "fabrication",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "health_screening",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "prototyping",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
