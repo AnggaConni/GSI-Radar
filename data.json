@@ -59828,5 +59828,441 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "7b531b0a9e68ac2f8515d727f0eeb560",
+        "timestamp": "2026-12-23T04:32:55.032508",
+        "title": "Pico Hydroelectric Bucket Generator",
+        "sources": [
+            "https://aidg.org",
+            "https://gizmodo.com/hydroelectric-bucket-will-gladly-help-you-miss-the-point-5020334",
+            "https://aidg.wordpress.com/2008/06/29/sam-redfield-on-pico-hydro-at-la-florida/",
+            "https://www.engadget.com/2008-06-28-bucket-based-hydroelectric-generator-powers-up-small-gadgets.html",
+            "https://www.appropedia.org/Pico-hydro_bucket_turbine",
+            "https://makezine.com/article/energy/bucket-borne-hydroelectric-generator/"
+        ],
+        "summary": "A low-cost, DIY hydroelectric generator housed in a 5-gallon bucket, designed for rural communities to provide basic electricity for LED lighting and phone charging using local water sources.",
+        "category": [
+            "Renewable Energy",
+            "Appropriate Technology",
+            "Hydroelectric Power"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Guatemala",
+            "region": "La Florida",
+            "lat": 15.1861076,
+            "lon": -91.8003875
+        },
+        "process": {
+            "how_it_works": "The system uses the kinetic energy of falling water to spin a modified car alternator housed within a plastic bucket, converting mechanical energy into electrical energy for battery storage.",
+            "materials_used": [
+                "5-gallon bucket",
+                "Modified car alternator",
+                "PVC pipes",
+                "Recycled materials"
+            ],
+            "step_by_step": [
+                "Identify a water source providing at least 30 feet of head pressure",
+                "Install PVC piping to deliver a flow rate of 26 gallons per minute to the turbine site",
+                "Direct the water flow into the bucket-housed turbine system to spin the alternator",
+                "Connect the modified car alternator to a 12-volt battery to store power for LED lights and mobile devices"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Provides a sustainable and affordable alternative to expensive kerosene or petrol generators for isolated families lacking grid access.",
+            "scale": "low"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 3,
+            "risk_type": [
+                "Electrical",
+                "Mechanical"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The system is relatively safe for its intended use. Primary risks include electrical short circuits during battery charging and mechanical failure of PVC components under water pressure (30 feet of head). While it involves DIY electrical generation, it is significantly safer than the kerosene or petrol alternatives it replaces."
+        },
+        "priority_score": 30,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_storage",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "productive_energy_use",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "prototyping",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "3391e5d492b7e0763a6709c380a5cae9",
+        "timestamp": "2026-12-23T04:33:18.391402",
+        "title": "$50 Water Turbine",
+        "sources": [
+            "https://opensourcefilms.org/lowtech/water_turbine.html",
+            "https://opensourcelowtech.org/",
+            "https://www.youtube.com/user/thesolarflower",
+            "http://www.solarflower.org",
+            "https://www.youtube.com/watch?v=qnTwa2y07Hc"
+        ],
+        "summary": "An open-source, portable micro-hydro system designed by Daniel Connell that generates electricity from flowing water using recycled materials and basic tools, producing significantly more energy than comparably priced solar panels.",
+        "category": [
+            "Renewable Energy",
+            "Micro-hydro",
+            "Open Source Hardware",
+            "Appropriate Technology"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Global",
+            "region": "Catalunya, Berlin, Scotland, and Nepal",
+            "lat": null,
+            "lon": null
+        },
+        "process": {
+            "how_it_works": "The system captures kinetic energy from flowing waterways to spin a turbine that generates electricity, utilizing a 'plug-and-play' design that avoids the need for dams or significant landscape modification.",
+            "materials_used": [
+                "Recycled materials",
+                "Basic hand tools",
+                "Scrap metal",
+                "Plastic components"
+            ],
+            "step_by_step": [
+                "Collect recycled materials and basic hand tools as per the open-source blueprints.",
+                "Construct the turbine blades and housing structure.",
+                "Assemble the generator component and internal mechanics.",
+                "Deploy the portable unit into a suitable flowing waterway.",
+                "Connect the output to a battery or direct electrical load for immediate use."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Provides an affordable, low-impact alternative to expensive solar panels and destructive large-scale hydroelectric dams for off-grid energy.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "mechanical",
+                "electrical"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The system involves moving mechanical parts and electricity generation in a wet environment. Risks include potential electrical shorts or shocks if not properly insulated, mechanical failure of recycled components under high water pressure, and physical injury from exposed turbine blades. While the design avoids major environmental disruption, DIY energy infrastructure requires careful attention to grounding and mechanical shielding."
+        },
+        "priority_score": 50,
+        "hidden_gem": true,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "adaptation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_storage",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "habitable_shelter",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "productive_assets",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "3a24800fd59857d80bd4ccacf99bc7ac",
+        "timestamp": "2026-12-23T04:33:34.189629",
+        "title": "S-Turbine (Sundermann Turbine)",
+        "sources": [
+            "https://www.youtube.com/watch?v=Fq_u63K2Xm0",
+            "https://www.abc.net.au/news/2012-08-01/farmer-invents-low-head-water-turbine/4169542",
+            "https://www.zdnet.com/article/australian-farmer-revolutionizes-water-turbine-technology/"
+        ],
+        "summary": "A unique bi-directional low-head water turbine designed to extract energy from slow-moving water and tidal flows. It utilizes a specialized gearbox that tilts the blades during rotation to ensure they provide a unidirectional force for nearly the entire cycle, overcoming the inefficiencies of traditional turbines in low-velocity environments.",
+        "category": [
+            "Renewable Energy",
+            "Hydroelectric",
+            "Mechanical Engineering"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Australia",
+            "region": "Heyfield, Victoria",
+            "lat": -37.9816865,
+            "lon": 146.7847464
+        },
+        "process": {
+            "how_it_works": "The turbine features a gearbox and blade system where the blades tilt during the rotating cycle. Specifically, the blades rotate half a revolution for every full rotation of the central shaft, allowing each blade to maintain a position that captures maximum force from the water for almost the entire 360-degree rotation.",
+            "materials_used": [
+                "Gearbox",
+                "Steel blades",
+                "Central shaft",
+                "Bike chains (prototype phase)",
+                "Portable frame"
+            ],
+            "step_by_step": [
+                "Water enters the turbine area at a low velocity or low head height.",
+                "The water pressure acts upon the tilted blades.",
+                "The internal gearbox synchronizes the blade tilt with the shaft rotation (1:2 ratio).",
+                "The blades maintain an optimal angle to the flow, generating continuous torque.",
+                "The mechanical energy is converted into electricity via a connected generator.",
+                "The bi-directional design allows the turbine to function regardless of flow direction, such as in tidal changes."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Traditional turbines are inefficient in slow-moving or shallow water because water often flows around the blades rather than pushing them; the S-Turbine captures energy from these previously non-viable sources.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "medium",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 3,
+            "risk_type": [
+                "Mechanical safety",
+                "Environmental impact"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The S-Turbine is a mechanical renewable energy device with low inherent risk. Primary hazards involve standard mechanical risks associated with moving underwater parts and potential minor ecological impacts on aquatic life (fish strike) or sediment transport. It lacks chemical, explosive, or high-fire risks."
+        },
+        "priority_score": 46,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "prototyping",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
