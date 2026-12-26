@@ -60264,5 +60264,343 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "6d9b30b01537e98c82ff306cf8cc1bf6",
+        "timestamp": "2026-12-26T04:19:04.847042",
+        "title": "Zambulance",
+        "sources": [
+            "https://www.bbc.com/news/business-14544716",
+            "https://www.zambikes.org/zambulance/",
+            "https://newatlas.com/the-zambulance-a-life-saving-bicycle-trailer/16417/",
+            "https://www.transaid.org/projects/the-mchinji-mwami-bicycle-ambulance-project/"
+        ],
+        "summary": "A specialized bicycle trailer designed by the social enterprise Zambikes to provide emergency medical transportation in rural Zambia, specifically engineered for rough terrain inaccessible to motorized vehicles.",
+        "category": [
+            "Healthcare",
+            "Transportation",
+            "Social Innovation"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "Zambia",
+            "region": "Rural communities",
+            "lat": null,
+            "lon": null
+        },
+        "process": {
+            "how_it_works": "A bicycle-towed trailer allows patients to lie flat in a stable environment while being transported to medical facilities across terrain that motorized ambulances cannot navigate.",
+            "materials_used": [
+                "Specialized bicycle trailer frame",
+                "Liquid-impervious mattress",
+                "Privacy curtain",
+                "Integrated IV hangers",
+                "Bicycle hitch"
+            ],
+            "step_by_step": [
+                "Attach the Zambulance trailer to a standard bicycle using the hitch mechanism",
+                "Place the patient on the liquid-impervious mattress to ensure they can lie flat",
+                "Utilize the privacy curtain for patient dignity and protection from weather elements",
+                "Secure IV fluid bags to the integrated hangers if medical treatment is ongoing",
+                "Transport the patient through rural paths to the nearest healthcare facility"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of emergency transport in remote areas which previously forced patients to travel on foot, ox-carts, or bicycle racks, leading to high mortality rates.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "easy"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Safety"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The Zambulance is a non-motorized, mechanical transport innovation. It poses no fire, explosion, or toxic chemical risks. The primary safety considerations are mechanical stability and road visibility, which are inherently low-risk compared to the life-threatening delays it mitigates. It significantly improves safety outcomes for patients compared to traditional methods like ox-carts or wheelbarrows."
+        },
+        "priority_score": 52,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "referral_logistics",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "care_delivery",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "microenterprise",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "finance_social_innovation",
+                "node_id": "social_enterprise",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "cbf8284c78740a88c860292f6dae319d",
+        "timestamp": "2026-12-26T04:19:24.572912",
+        "title": "Motorcycle Sidecar Ambulances of Abhujmarh",
+        "sources": [
+            "https://www.unicef.org/india/",
+            "https://www.thenationalherald.com/sidecar-ambulances-help-moms-give-birth-in-india/",
+            "https://www.ndtv.com/india-news/motorcycle-ambulances-saving-lives-in-chhattisgarhs-remote-villages-1834575",
+            "https://www.aljazeera.com/gallery/2022/12/21/photos-sidecar-ambulances-help-pregnant-women-in-india"
+        ],
+        "summary": "An improvised medical transport solution consisting of a motorcycle with a custom-built sidecar bed and canopy, designed to navigate the dense forests and roadless terrain of Chhattisgarh's Abhujmarh region to provide emergency medical access to tribal communities.",
+        "category": [
+            "Healthcare",
+            "Transportation",
+            "Emergency Services"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "India",
+            "region": "Chhattisgarh",
+            "lat": 21.6637359,
+            "lon": 81.8406351
+        },
+        "process": {
+            "how_it_works": "A standard motorcycle is fitted with a custom-engineered sidecar that acts as a mobile hospital bed, allowing a patient to lie down while being transported through narrow forest paths and over difficult terrain.",
+            "materials_used": [
+                "Standard motorcycle",
+                "Custom steel sidecar frame",
+                "Stretcher/Bed",
+                "Canvas canopy",
+                "Reinforced suspension"
+            ],
+            "step_by_step": [
+                "Design a lightweight yet durable steel frame for a sidecar attachment.",
+                "Attach the frame to a high-torque motorcycle suitable for off-road use.",
+                "Install a padded stretcher or hospital bed onto the sidecar frame.",
+                "Mount a protective white canvas canopy over the sidecar to shield patients from weather.",
+                "Deploy the units to health workers in remote forest zones to replace manual carrying methods."
+            ]
+        },
+        "impact": {
+            "problem_solved": "High maternal mortality and lack of emergency transport in roadless, forested tribal areas where patients previously had to be carried manually for over 10 miles.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "Physical safety",
+                "Safety gear"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The innovation is a mechanical modification of a standard vehicle for use in extreme terrain. While it provides a critical life-saving service, the improvised nature of the sidecar may lack standard safety features like roll protection or advanced suspension, posing a risk of tipping or mechanical failure on steep riverbanks and narrow forest tracks."
+        },
+        "priority_score": 50,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "mobility_tools",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "referral_logistics",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "mobility_need",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "5065434cdc8a1805f15d69ef330e1e00",
+        "timestamp": "2026-12-26T04:19:43.657637",
+        "title": "Telai Bamboo Stretcher",
+        "sources": [
+            "https://www.ndtv.com",
+            "https://www.youtube.com/watch?v=6EQyn_x0YUN",
+            "https://www.eastmojo.com",
+            "https://nltv.in/critically-ill-patients-carried-on-a-bamboo-stretcher-in-tamenglong-dist/",
+            "https://www.thesangaiexpress.com"
+        ],
+        "summary": "The Telai is a community-led emergency medical transport system in Manipur's Tamenglong district, utilizing improvised bamboo stretchers to navigate steep, roadless terrain where motorized transport is unavailable.",
+        "category": [
+            "Healthcare",
+            "Transportation",
+            "Emergency Services",
+            "Community Development"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "India",
+            "region": "Tamenglong, Manipur",
+            "lat": 24.9858596,
+            "lon": 93.5039967
+        },
+        "process": {
+            "how_it_works": "A stretcher is constructed from local bamboo and cloth, then carried manually by a large team of volunteers who navigate difficult geographical barriers in shifts.",
+            "materials_used": [
+                "Bamboo poles",
+                "Cloth"
+            ],
+            "step_by_step": [
+                "Harvest sturdy bamboo poles from the local environment.",
+                "Construct a frame and attach cloth to create a secure platform for the patient.",
+                "Mobilize a team of 70 to 80 community volunteers.",
+                "Carry the stretcher across rivers and high-altitude terrain for several hours.",
+                "Rotate carrying duties among volunteers to maintain pace and safety.",
+                "Reach a road-accessible point to hand over the patient to a motorized ambulance."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of road connectivity and emergency medical access in remote, mountainous regions.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "easy"
+        },
+        "origin": {
+            "knowledge_source": [
+                "traditional"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "environment",
+                "safety gear"
+            ],
+            "safety_level": "low",
+            "needs_intervention": true,
+            "explanation": "The Telai is a grassroots manual transport system. While the materials are non-hazardous, the safety level is low due to the extreme physical risks involved in navigating steep, high-altitude terrain and river crossings without professional safety gear or medical stabilization. The high number of volunteers required and the duration of transport pose significant physical injury risks to both the patient and the carriers."
+        },
+        "priority_score": 60,
+        "hidden_gem": true,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "digital_access_connectivity",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "referral_logistics",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
