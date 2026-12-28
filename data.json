@@ -60602,5 +60602,395 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "f651a82cd556409478b5cfe74df8bfec",
+        "timestamp": "2026-12-28T04:25:55.880872",
+        "title": "Abraham Mungowa's Recycled Grain Thresher",
+        "sources": [
+            "https://www.youtube.com/watch?v=nbc_namibia_mungowa_thresher",
+            "https://www.nbc.na",
+            "https://www.namibian.com.na"
+        ],
+        "summary": "A self-taught inventor in Namibia developed a grain thresher using recycled materials to automate the processing of mahangu and sorghum, significantly reducing the manual labor required by rural farmers.",
+        "category": [
+            "Agriculture",
+            "Mechanical Engineering",
+            "Waste Management"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "Namibia",
+            "region": "Kavango West",
+            "lat": -18.256111,
+            "lon": 18.970201
+        },
+        "process": {
+            "how_it_works": "The machine utilizes a rotating drum equipped with internal bars that mechanically agitate harvested stalks, separating the grain from the chaff through friction and impact.",
+            "materials_used": [
+                "Recycled metal",
+                "Discarded materials",
+                "Rotating drum",
+                "Internal bars",
+                "Optional small motor"
+            ],
+            "step_by_step": [
+                "Salvage discarded and recycled metal materials from the local area.",
+                "Construct a cylindrical drum capable of rotation.",
+                "Install internal bars or beaters inside the drum to provide the necessary friction for threshing.",
+                "Mount the drum on a frame and attach a manual crank or a small motor for power.",
+                "Feed harvested mahangu or sorghum stalks into the drum while it is rotating to separate the grains."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Eliminates the back-breaking manual labor of traditional threshing and improves community food security.",
+            "scale": "low"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "Mechanical safety",
+                "Physical injury"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": true,
+            "explanation": "The invention is a mechanical device built from recycled materials. While it addresses a significant agricultural need, the use of a rotating drum with internal bars presents risks of entanglement, crushing, or structural failure if not properly shielded or balanced. Grassroots mechanical innovations often lack standard safety guards and emergency shut-off mechanisms."
+        },
+        "priority_score": 34,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "food_access",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "food_processing",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "local_material_inputs",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "productive_energy_use",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "environment_circular_economy",
+                "node_id": "treatment_processing",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "1d6bf6c371269e9489f78c7296729088",
+        "timestamp": "2026-12-28T04:26:11.510593",
+        "title": "ASI Thresher",
+        "sources": [
+            "https://www.tandfonline.com/doi/full/10.1080/23311932.2021.1941447",
+            "https://www.africarice.org",
+            "https://www.saed.sn",
+            "https://isra.sn",
+            "https://www.africarice.org/asi-thresher"
+        ],
+        "summary": "A localized rice threshing machine adapted from Philippine designs by Senegalese engineers to suit West African rice varieties, specifically designed for local manufacture by blacksmiths to reduce post-harvest labor and losses.",
+        "category": [
+            "Agricultural Machinery",
+            "Food Processing",
+            "Appropriate Technology"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "Senegal",
+            "region": "West Africa",
+            "lat": 14.7447084,
+            "lon": -17.5207808
+        },
+        "process": {
+            "how_it_works": "A mechanical thresher powered by either a human-operated pedal system or a small engine that separates rice grains from stalks efficiently.",
+            "materials_used": [
+                "Steel",
+                "Iron",
+                "Small engine",
+                "Pedal mechanism",
+                "Locally sourced metal components"
+            ],
+            "step_by_step": [
+                "Local blacksmiths fabricate the machine frame and threshing drum using available materials",
+                "Harvested rice stalks are fed into the machine's rotating drum",
+                "The drum, powered by pedals or an engine, mechanically separates the grain from the straw",
+                "The grain is collected at the base while straw is ejected from the side"
+            ]
+        },
+        "impact": {
+            "problem_solved": "High post-harvest losses and the extreme physical burden of manual threshing on women farmers.",
+            "scale": "high"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 3,
+            "risk_type": [
+                "Safety"
+            ],
+            "safety_level": "medium",
+            "needs_intervention": false,
+            "explanation": "The ASI thresher is a mechanical device with moving parts that pose a risk of physical injury if safety guards are not properly installed or maintained. Small engines used in some versions present minor fire and exhaust risks, but overall, the technology is safe for its intended agricultural use when basic mechanical safety standards are followed."
+        },
+        "priority_score": 62,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "food_processing",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "adaptation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "fabrication",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "3128b575c081a4963f2cced97f76c459",
+        "timestamp": "2026-12-28T04:26:26.623269",
+        "title": "Hosterwell Lapasam's Manual Rice Winnowing and Threshing Machine",
+        "sources": [
+            "https://nif.org.in/",
+            "https://www.mbda.gov.in/hosterwell-lapasam-innovator",
+            "https://mbda.gov.in/"
+        ],
+        "summary": "A mechanical, hand-operated device designed by a local farmer to streamline the threshing and winnowing of rice, eliminating the need for manual hand-beating and external power sources like fuel or electricity.",
+        "category": [
+            "Agriculture",
+            "Mechanical Engineering",
+            "Grassroots Innovation"
+        ],
+        "innovation_level": "grassroots",
+        "location": {
+            "country": "India",
+            "region": "West Jaintia Hills, Meghalaya",
+            "lat": 25.4425965,
+            "lon": 92.2988275
+        },
+        "process": {
+            "how_it_works": "The machine uses a manual hand-cranked fan to create airflow for winnowing while simultaneously utilizing a mechanical system with screens to separate the grain from the chaff and stalks.",
+            "materials_used": [
+                "Hand-cranked fan mechanism",
+                "Separation screens",
+                "Mechanical frame",
+                "Gears and pulleys"
+            ],
+            "step_by_step": [
+                "Feed the harvested rice stalks into the threshing section of the machine.",
+                "Manually rotate the hand crank to power the internal fan and screening mechanism.",
+                "The fan blows away the lighter chaff and dust (winnowing).",
+                "The heavier grains fall through a series of screens that filter out remaining debris.",
+                "Collect the processed, high-purity grain from the output tray."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Reduces the time-consuming and physically exhausting nature of traditional manual hand-beating methods and provides an affordable alternative to expensive motorized machinery.",
+            "scale": "low"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "self-taught"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Mechanical"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "This is a manual, human-powered mechanical device. The primary risks are limited to minor mechanical pinch points from the hand-cranked mechanism and potential respiratory irritation from grain dust or chaff. It eliminates the fire and explosion risks associated with motorized equipment."
+        },
+        "priority_score": 26,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "health_screening",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "water_management",
+                "node_id": "water_purification",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
