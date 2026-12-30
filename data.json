@@ -60992,5 +60992,388 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "f3246413fd700340e92e636e093c3eed",
+        "timestamp": "2026-12-30T04:42:23.290628",
+        "title": "Negros Occidental Social Housing (Cement Bamboo Frame Technology)",
+        "sources": [
+            "https://www.hiltifoundation.org/en/Projects/Bamboo-Construction-for-Social-Housing-in-Negros-Occidental",
+            "https://www.base-builds.com",
+            "https://www.hiltifoundation.org",
+            "https://www.base-builds.com/our-technology/"
+        ],
+        "summary": "A large-scale social housing initiative in the Philippines that utilizes Cement Bamboo Frame Technology (CBFT) to construct disaster-resilient homes. The project combines traditional bamboo construction with modern engineering to provide safe, affordable housing for low-income families while supporting the local economy through a sustainable bamboo supply chain.",
+        "category": [
+            "Sustainable Construction",
+            "Social Housing",
+            "Disaster Resilience",
+            "Green Building"
+        ],
+        "innovation_level": "institutional",
+        "location": {
+            "country": "Philippines",
+            "region": "Negros Occidental",
+            "lat": 10.416667,
+            "lon": 123.0
+        },
+        "process": {
+            "how_it_works": "The system employs load-bearing frames made of treated bamboo, which are reinforced with metal connections and finished with a multi-layered cement-mortar plaster. This creates a composite structure that leverages bamboo's flexibility for earthquake resistance and cement's durability for weather protection.",
+            "materials_used": [
+                "Treated bamboo",
+                "Metal connections",
+                "Cement-mortar plaster",
+                "Engineered bamboo"
+            ],
+            "step_by_step": [
+                "Harvest and treat bamboo to ensure resistance to pests and decay",
+                "Construct load-bearing frames using the treated bamboo",
+                "Reinforce structural joints and frames with metal connections",
+                "Apply multiple layers of cement-mortar plaster over the bamboo framework to create solid walls",
+                "Integrate the structure into a local supply chain for maintenance and scalability"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of affordable, earthquake-resilient housing for low-income families and the need for sustainable building materials.",
+            "scale": "high"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Fire hazard",
+                "Safety gear"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The Cement Bamboo Frame Technology (CBFT) is a well-engineered, disaster-resilient construction method supported by professional foundations. The primary risks are standard construction safety hazards and potential fire risks inherent to organic materials, though these are significantly mitigated by the cement-mortar plaster encasement and chemical treatments. The technology is specifically designed to improve safety in earthquake-prone regions."
+        },
+        "priority_score": 58,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category",
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "habitable_shelter",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "transport_mobility",
+                "node_id": "logistics",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "repair_maintenance",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "resilience_safety",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "bc09dab52a86a64301ac2d35ec98b6ea",
+        "timestamp": "2026-12-30T04:42:40.993782",
+        "title": "Composite Bamboo Shear Walls (CBSW) for Rural Housing",
+        "sources": [
+            "https://builtbn.org/project/composite-bamboo-shear-walls-for-affordable-housing-worldwide-case-study-of-el-salvador/",
+            "https://www.arup.com/projects/composite-bamboo-shear-walls",
+            "https://www.arup.com/news-and-events/arup-designed-low-cost-bamboo-housing-system-receives-international-certification"
+        ],
+        "summary": "A pilot project in Suchitoto, El Salvador, introducing Composite Bamboo Shear Walls (CBSW) for affordable, seismic-resistant, and low-carbon rural housing. The system utilizes a bio-based structural frame encased in cement render to mimic the performance of reinforced concrete with a significantly lower environmental footprint.",
+        "category": [
+            "Sustainable Construction",
+            "Affordable Housing",
+            "Disaster Resilience"
+        ],
+        "innovation_level": "institutional",
+        "location": {
+            "country": "El Salvador",
+            "region": "Suchitoto",
+            "lat": 13.9367228,
+            "lon": -89.0259345
+        },
+        "process": {
+            "how_it_works": "The system creates a high-strength composite wall where a primary bamboo or timber frame and a secondary lattice provide structural form, while wire mesh and cement plaster provide shear strength and durability, behaving similarly to reinforced concrete.",
+            "materials_used": [
+                "Bamboo",
+                "Timber",
+                "Cane",
+                "Wire mesh",
+                "Cement render"
+            ],
+            "step_by_step": [
+                "Construct a primary structural frame using timber or bamboo",
+                "Attach a secondary lattice made of cane or bamboo lath to the frame",
+                "Wrap the entire lattice structure in wire mesh",
+                "Apply a cement render plaster over the mesh to create a solid, high-strength wall"
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of affordable, disaster-resilient housing in seismic and hurricane-prone regions, and high embodied carbon in traditional building materials.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "formal_education"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Fire hazard",
+                "Safety gear"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The innovation uses natural organic materials which present a minor fire hazard, but the cement render coating significantly mitigates this risk. As the technology is already codified in building standards and engineered for seismic/hurricane resilience, it is considered safe. Risks are limited to standard construction hazards requiring basic safety gear like masks for cement dust and gloves."
+        },
+        "priority_score": 42,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category",
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "habitable_shelter",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "resilience_safety",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "9aa6c918ed4f1b2d94740ef5af0419a0",
+        "timestamp": "2026-12-30T04:42:58.081934",
+        "title": "Cement Bamboo Frame Technology (CBFT)",
+        "sources": [
+            "https://www.habitatnepal.org/",
+            "https://www.base-builds.com/news-and-events/base-bahay-habitat-for-humanity-philippines-and-nepal-and-the-hilti-foundation-forge-partnership-to-address-housing-crisis/",
+            "https://www.hiltifoundation.org/en/projects/cement-bamboo-frame-technology",
+            "https://www.habitat.org/newsroom/2023/innovative-housing-solution-leads-new-beginnings-families-nepal"
+        ],
+        "summary": "A sustainable and disaster-resilient housing solution implemented in Nepal that combines treated bamboo skeletons with a thin cement-mortar skin to provide earthquake and wind resistance while reducing material costs.",
+        "category": [
+            "Sustainable Construction",
+            "Disaster Relief",
+            "Green Building"
+        ],
+        "innovation_level": "institutional",
+        "location": {
+            "country": "Nepal",
+            "region": "Eastern Terai",
+            "lat": null,
+            "lon": null
+        },
+        "process": {
+            "how_it_works": "The technology uses treated bamboo culms to create a structural frame which is then plastered with a 2-3 centimeter thick cement-mortar skin, creating a composite material that is lightweight yet strong enough to withstand seismic loads.",
+            "materials_used": [
+                "Treated bamboo culms",
+                "Cement",
+                "Mortar",
+                "Wire mesh",
+                "Bamboo grass"
+            ],
+            "step_by_step": [
+                "Harvest and treat local bamboo culms to ensure durability and pest resistance.",
+                "Assemble the bamboo culms into a structural frame for the house.",
+                "Install a wire mesh or lath over the bamboo frame.",
+                "Apply a thin layer of cement-mortar (2-3 cm) over the frame to create the 'skin'.",
+                "Allow the structure to cure to achieve full seismic and wind resistance."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Addresses the post-earthquake housing crisis by providing affordable, earthquake-resistant homes using locally available materials.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Chemical",
+                "Structural"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "Cement Bamboo Frame Technology is a recognized and engineered construction method. The primary risks are low and involve the handling of chemical preservatives for bamboo treatment and ensuring adherence to structural specifications during the application of the cement skin. The use of a cement-mortar shell significantly mitigates the inherent fire risk of bamboo."
+        },
+        "priority_score": 42,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "construction",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category",
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "local_materials",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_resources",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "habitable_shelter",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "agriculture_food_security",
+                "node_id": "harvest_postharvest",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "construction_shelter",
+                "node_id": "resilience_safety",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
