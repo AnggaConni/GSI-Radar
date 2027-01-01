@@ -1451,7 +1451,7 @@
     },
     {
         "report_metadata": {
-            "report_id": "gsi-current",
+            "report_id": "gsi-older",
             "generated_at": "2026-10-02T17:27:19.502403",
             "period": "Q4 2026",
             "total_records_analyzed": 380,
@@ -4712,6 +4712,3317 @@
                 {
                     "source": "self-taught",
                     "count": 18
+                }
+            ]
+        }
+    },
+    {
+        "report_metadata": {
+            "report_id": "gsi-current",
+            "generated_at": "2027-01-01T05:04:05.573017",
+            "period": "Q1 2027",
+            "total_records_analyzed": 455,
+            "schema_version": "2.0"
+        },
+        "global_summary": {
+            "total_innovations": 455,
+            "grassroots_percentage": 42.86,
+            "institutional_percentage": 25.49,
+            "semi_formal_percentage": 31.65
+        },
+        "top_categories": [
+            {
+                "category": "Waste Management & Circular Economy",
+                "count": 42,
+                "trend": "increasing"
+            },
+            {
+                "category": "Renewable Energy (Decentralized)",
+                "count": 35,
+                "trend": "increasing"
+            },
+            {
+                "category": "Sustainable Construction",
+                "count": 28,
+                "trend": "stable"
+            },
+            {
+                "category": "Maternal & Child Healthcare",
+                "count": 22,
+                "trend": "stable"
+            },
+            {
+                "category": "Financial Inclusion (Fintech/VSLA)",
+                "count": 18,
+                "trend": "increasing"
+            }
+        ],
+        "geographic_insights": [
+            {
+                "region": "East Africa (Kenya, Uganda, Tanzania)",
+                "key_pattern": "Hub for circular economy and waste-to-energy (Biogas, BSF, Plastic Upcycling).",
+                "risk_level": "medium"
+            },
+            {
+                "region": "South Asia (India, Nepal)",
+                "key_pattern": "Frugal medical engineering and traditional agricultural restoration.",
+                "risk_level": "low"
+            },
+            {
+                "region": "Latin America (Bolivia, Nicaragua, Mexico)",
+                "key_pattern": "Water management, manual drilling, and ancient agricultural systems (Chinampas).",
+                "risk_level": "low"
+            },
+            {
+                "region": "Global North (USA, Europe)",
+                "key_pattern": "Structural upcycling of industrial waste (Wind turbine blades, shipping containers).",
+                "risk_level": "low"
+            }
+        ],
+        "risk_analysis": {
+            "high_risk_cases": 18,
+            "critical_cases": 18,
+            "top_risk_types": [
+                "Fire hazard (DIY Energy)",
+                "Explosion (Methane/Pressure)",
+                "Toxic fumes (Plastic melting/Metal casting)",
+                "Biological pathogens (Humanure/BSF)"
+            ],
+            "emerging_risks": [
+                "Dust explosions in informal charcoal briquette manufacturing.",
+                "Structural fatigue in repurposed aluminum and PVC mobility aids.",
+                "Toxic off-gassing from uncertified plastic-sand composite roofing tiles.",
+                "Asphyxiation in airtight underground grain storage pits."
+            ]
+        },
+        "innovation_patterns": [
+            {
+                "pattern_name": "Waste-to-Infrastructure",
+                "description": "Repurposing industrial and consumer waste (PET bottles, wind blades, tires) into structural building components.",
+                "regions": [
+                    "Nigeria",
+                    "Denmark",
+                    "Guatemala",
+                    "Vietnam"
+                ],
+                "risk_level": "medium"
+            },
+            {
+                "pattern_name": "Digitized Informal Finance",
+                "description": "Modernizing traditional savings circles (VSLA, Chamas, Tontines) with mobile money and digital ledgers.",
+                "regions": [
+                    "Kenya",
+                    "Benin",
+                    "Senegal",
+                    "Ghana"
+                ],
+                "risk_level": "low"
+            },
+            {
+                "pattern_name": "Indigenous-Tech Hybrids",
+                "description": "Combining ancestral knowledge (Cool burning, Inuit tracking) with AI, drones, and IoT for climate adaptation.",
+                "regions": [
+                    "Australia",
+                    "Canada",
+                    "Brazil",
+                    "Peru"
+                ],
+                "risk_level": "low"
+            }
+        ],
+        "hidden_gems": [
+            {
+                "title": "Hot Pepper Solution",
+                "country": "Global",
+                "reason": "Zero-cost, highly effective natural pest control with immediate food security impact."
+            },
+            {
+                "title": "Bhungroo",
+                "country": "India",
+                "reason": "Dual-purpose flood mitigation and drought irrigation using sub-surface aquifer injection."
+            },
+            {
+                "title": "Zaï pits",
+                "country": "Burkina Faso",
+                "reason": "Simple manual technique that has restored millions of hectares of desertified land."
+            },
+            {
+                "title": "Liter of Light",
+                "country": "Philippines",
+                "reason": "Zero-carbon daytime lighting using refraction; replaces hazardous kerosene in dense slums."
+            },
+            {
+                "title": "Moringa Seed Purification",
+                "country": "Sudan",
+                "reason": "Traditional botanical coagulant replacing expensive chemicals for water treatment."
+            }
+        ],
+        "intervention_opportunities": [
+            {
+                "type": "training",
+                "target": "Jua Kali Metal Casters and DIY Biogas Builders",
+                "priority_level": "high",
+                "justification": "High critical risk scores (8-9) due to explosion and toxic fume hazards in informal industrial settings."
+            },
+            {
+                "type": "regulation",
+                "target": "Grassroots FM Radio Transmitters",
+                "priority_level": "medium",
+                "justification": "Potential interference with emergency and aviation frequencies despite high social value."
+            },
+            {
+                "type": "research",
+                "target": "Plastic-Sand Composite Durability",
+                "priority_level": "medium",
+                "justification": "Need to validate long-term structural stability and microplastic leaching in tropical climates."
+            },
+            {
+                "type": "funding",
+                "target": "3D-Printed Prosthetics Labs",
+                "priority_level": "medium",
+                "justification": "Scalable, high-impact medical intervention with low material costs but high hardware barriers."
+            }
+        ],
+        "knowledge_insights": {
+            "most_common_source": "adapted_from_existing",
+            "trend": "shifting",
+            "observation": "Rapid transition from purely traditional methods to hybrid models incorporating internet-sourced DIY guides and mobile technology."
+        },
+        "recommendations": [
+            "Establish 'Safety-Certified Grassroots Hubs' to provide technical oversight for high-risk energy and metalworking innovations.",
+            "Integrate indigenous ecological knowledge into national AI-driven climate adaptation strategies.",
+            "Standardize 'Clean Birth Kit' components for local manufacturing to reduce maternal sepsis.",
+            "Provide technical validation for structural upcycling (wind blades/shipping containers) to meet building codes.",
+            "Incentivize the shift from physical VSLA lockboxes to digital sub-wallets to reduce theft and fraud.",
+            "Develop low-cost pH and pathogen testing kits for grassroots humanure and BSF composting systems."
+        ],
+        "implementation_intelligence": {
+            "schema_version": "1.0",
+            "pipeline": [
+                {
+                    "stage": "Innovation",
+                    "description": "What innovations are being observed?",
+                    "record_count": 455,
+                    "basis": "data.json"
+                },
+                {
+                    "stage": "Evidence",
+                    "description": "What is directly observed versus inferred?",
+                    "observed_matches": 319,
+                    "inferred_matches": 2943,
+                    "basis": "pathway_matches + source records"
+                },
+                {
+                    "stage": "System Pathway",
+                    "description": "Where does the innovation sit in a thematic system?",
+                    "domains_mapped": 20,
+                    "basis": "pathways.json"
+                },
+                {
+                    "stage": "Policy Relevance",
+                    "description": "Why might the evidence matter for public policy, planning or institutional action?",
+                    "items": 4,
+                    "basis": "AI synthesis + intervention opportunities"
+                },
+                {
+                    "stage": "Stakeholders",
+                    "description": "Who may implement, validate, govern or provide feedback?",
+                    "groups": 19,
+                    "basis": "pathway implementation contexts"
+                },
+                {
+                    "stage": "Policy Options",
+                    "description": "What types of policy or support instruments could respond?",
+                    "options": 4,
+                    "basis": "intervention opportunities"
+                },
+                {
+                    "stage": "Implementation",
+                    "description": "What practical steps could translate an option into action?",
+                    "actions": 4,
+                    "basis": "derived implementation scaffold; validate locally"
+                },
+                {
+                    "stage": "Feedback",
+                    "description": "How does implementation evidence return to the intelligence cycle?",
+                    "feedback_loops": 3,
+                    "basis": "monitoring and future evidence"
+                }
+            ],
+            "innovation": {
+                "top_records": [
+                    {
+                        "id": "268eab279cb422e8a07947e077866ef2",
+                        "title": "Hot Pepper Solution",
+                        "country": "Global (Peace Corps programme countries)",
+                        "priority_score": 84,
+                        "pathways": [
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "42edaa6e65aab43f2ee7eb0daa9e0505",
+                        "title": "Eco-Fuel Africa",
+                        "country": "Uganda",
+                        "priority_score": 84,
+                        "pathways": [
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "productive_tool",
+                                "node": "Productive Tool",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "soil_management",
+                                "node": "Soil Management",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "collection",
+                                "node": "Collection",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "energy_access",
+                                "domain": "Energy Access",
+                                "node_id": "energy_distribution",
+                                "node": "Energy Distribution",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "food_processing",
+                                "node": "Food Processing",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "livelihoods_employment",
+                                "domain": "Livelihoods & Employment",
+                                "node_id": "market_access",
+                                "node": "Market Access",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "energy_access",
+                                "domain": "Energy Access",
+                                "node_id": "productive_energy_use",
+                                "node": "Productive Energy Use",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "reuse_circularity",
+                                "node": "Reuse & Circularity",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "treatment_processing",
+                                "node": "Treatment & Processing",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "urban_services",
+                                "node": "Urban Services",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "water_management",
+                                "domain": "Water Management",
+                                "node_id": "water_distribution",
+                                "node": "Water Distribution",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "4c71acde070a84327d8db45ace42c5d8",
+                        "title": "SOIL's EkoLakay Service in Haiti",
+                        "country": "Haiti",
+                        "priority_score": 82,
+                        "pathways": [
+                            {
+                                "domain_id": "water_management",
+                                "domain": "Water Management",
+                                "node_id": "water_sanitation",
+                                "node": "WASH & Sanitation",
+                                "match": "exact",
+                                "confidence": 1.0,
+                                "evidence": [
+                                    "category",
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "health_medical_access",
+                                "domain": "Health & Medical Access",
+                                "node_id": "referral_logistics",
+                                "node": "Referral & Logistics",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "reuse_circularity",
+                                "node": "Reuse & Circularity",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "soil_management",
+                                "node": "Soil Management",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "treatment_processing",
+                                "node": "Treatment & Processing",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "construction_shelter",
+                                "domain": "Construction & Shelter",
+                                "node_id": "water_sanitation_infrastructure",
+                                "node": "Water & Sanitation Infrastructure",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "health_medical_access",
+                                "domain": "Health & Medical Access",
+                                "node_id": "care_delivery",
+                                "node": "Care Delivery",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "collection",
+                                "node": "Collection",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "ecosystem_restoration",
+                                "node": "Ecosystem Restoration",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "food_access",
+                                "node": "Food Access",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "health_medical_access",
+                                "domain": "Health & Medical Access",
+                                "node_id": "prevention_hygiene",
+                                "node": "Prevention & Hygiene",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "productive_tool",
+                                "node": "Productive Tool",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "biodiversity_ecosystem_restoration",
+                                "domain": "Biodiversity & Ecosystem Restoration",
+                                "node_id": "restoration",
+                                "node": "Ecosystem Restoration",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "urban_services",
+                                "node": "Urban Services",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "00d815ea23374038abb47254a01316bb",
+                        "title": "Long-tail boat (Ruea Hang Yao)",
+                        "country": "Thailand",
+                        "priority_score": 82,
+                        "pathways": [
+                            {
+                                "domain_id": "transport_mobility",
+                                "domain": "Transportation & Mobility",
+                                "node_id": "mobility_tools",
+                                "node": "Mobility Tools",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "adaptation",
+                                "node": "Adaptation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "88e46a12cf8cd7970066c4d008700339",
+                        "title": "Jua Kali Recycled Aluminum Sand-Casting and Tooling",
+                        "country": "Kenya",
+                        "priority_score": 82,
+                        "pathways": [
+                            {
+                                "domain_id": "water_management",
+                                "domain": "Water Management",
+                                "node_id": "water_reuse",
+                                "node": "Water Reuse",
+                                "match": "exact",
+                                "confidence": 1.0,
+                                "evidence": [
+                                    "category"
+                                ]
+                            },
+                            {
+                                "domain_id": "livelihoods_employment",
+                                "domain": "Livelihoods & Employment",
+                                "node_id": "productive_assets",
+                                "node": "Productive Assets",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "productive_tool",
+                                "node": "Productive Tool",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "collection",
+                                "node": "Collection",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "construction_shelter",
+                                "domain": "Construction & Shelter",
+                                "node_id": "construction",
+                                "node": "Construction",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "local_material_inputs",
+                                "node": "Local Inputs",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "prototyping",
+                                "node": "Prototyping",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "aad279fce548e0c2600136913563572f",
+                        "title": "Terra Preta",
+                        "country": "Brazil",
+                        "priority_score": 80,
+                        "pathways": [
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "reuse_circularity",
+                                "node": "Reuse & Circularity",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "soil_management",
+                                "node": "Soil Management",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "energy_access",
+                                "domain": "Energy Access",
+                                "node_id": "energy_resources",
+                                "node": "Energy Resources",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "productive_tool",
+                                "node": "Productive Tool",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "urban_services",
+                                "node": "Urban Services",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "construction_shelter",
+                                "domain": "Construction & Shelter",
+                                "node_id": "water_sanitation_infrastructure",
+                                "node": "Water & Sanitation Infrastructure",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "9cce1da7f87d2b3afaaff11a3eb4c90f",
+                        "title": "The Zabbaleen Informal Recycling System",
+                        "country": "Egypt",
+                        "priority_score": 78,
+                        "pathways": [
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "collection",
+                                "node": "Collection",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "sorting_recovery",
+                                "node": "Sorting & Recovery",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "finance_social_innovation",
+                                "domain": "Finance & Social Innovation",
+                                "node_id": "collective_action",
+                                "node": "Collective Action",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "cultivation",
+                                "node": "Cultivation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "food_processing",
+                                "node": "Food Processing",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "local_mobility",
+                                "node": "Local Mobility",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "finance_social_innovation",
+                                "domain": "Finance & Social Innovation",
+                                "node_id": "local_organization",
+                                "node": "Local Organization",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "energy_access",
+                                "domain": "Energy Access",
+                                "node_id": "productive_energy_use",
+                                "node": "Productive Energy Use",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "reuse_circularity",
+                                "node": "Reuse & Circularity",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "treatment_processing",
+                                "node": "Treatment & Processing",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "urban_services",
+                                "node": "Urban Services",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "a530cd223ad94c50506c91684a657913",
+                        "title": "Niels Bohr Parking Garage Wind Turbine Blade Facade",
+                        "country": "Sweden",
+                        "priority_score": 78,
+                        "pathways": [
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "construction_shelter",
+                                "domain": "Construction & Shelter",
+                                "node_id": "construction",
+                                "node": "Construction",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "energy_access",
+                                "domain": "Energy Access",
+                                "node_id": "energy_generation",
+                                "node": "Energy Generation",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "energy_access",
+                                "domain": "Energy Access",
+                                "node_id": "energy_resources",
+                                "node": "Energy Resources",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "public_space",
+                                "node": "Public Space",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "repair_maintenance",
+                                "node": "Repair & Maintenance",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "reuse_circularity",
+                                "node": "Reuse & Circularity",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "water_management",
+                                "domain": "Water Management",
+                                "node_id": "water_reuse",
+                                "node": "Water Reuse",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "43fb555c6827305e1c32962e78c2ed64",
+                        "title": "Household Metal Silo",
+                        "country": [
+                            "Swaziland",
+                            "Kenya",
+                            "Malawi",
+                            "Zambia"
+                        ],
+                        "priority_score": 78,
+                        "pathways": [
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "food_access",
+                                "node": "Food Access",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "harvest_postharvest",
+                                "node": "Harvest & Post-Harvest",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "2f295b7c749946ccf33ca3e2ec42a905",
+                        "title": "Chinampa system",
+                        "country": "Mexico",
+                        "priority_score": 78,
+                        "pathways": [
+                            {
+                                "domain_id": "water_management",
+                                "domain": "Water Management",
+                                "node_id": "wastewater_management",
+                                "node": "Wastewater Management",
+                                "match": "exact",
+                                "confidence": 1.0,
+                                "evidence": [
+                                    "category"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "harvest_postharvest",
+                                "node": "Harvest & Post-Harvest",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "local_mobility",
+                                "node": "Local Mobility",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "transport_mobility",
+                                "domain": "Transportation & Mobility",
+                                "node_id": "logistics",
+                                "node": "Local Logistics",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "reuse_circularity",
+                                "node": "Reuse & Circularity",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "sorting_recovery",
+                                "node": "Sorting & Recovery",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "peace_community_resilience",
+                                "domain": "Peace & Community Resilience",
+                                "node_id": "community_resilience",
+                                "node": "Community Resilience",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "cultivation",
+                                "node": "Cultivation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "climate_adaptation_disaster_resilience",
+                                "domain": "Climate Adaptation & Disaster Resilience",
+                                "node_id": "local_adaptation",
+                                "node": "Local Adaptation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "climate_adaptation_disaster_resilience",
+                                "domain": "Climate Adaptation & Disaster Resilience",
+                                "node_id": "recovery_resilience",
+                                "node": "Recovery & Resilience",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "health_medical_access",
+                                "domain": "Health & Medical Access",
+                                "node_id": "referral_logistics",
+                                "node": "Referral & Logistics",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "soil_management",
+                                "node": "Soil Management",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "urban_community_systems",
+                                "domain": "Urban & Community Systems",
+                                "node_id": "urban_services",
+                                "node": "Urban Services",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "construction_shelter",
+                                "domain": "Construction & Shelter",
+                                "node_id": "water_sanitation_infrastructure",
+                                "node": "Water & Sanitation Infrastructure",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "8872649a2d80af1bbe30fe93d65b123f",
+                        "title": "Voltarent ECU",
+                        "country": "Kenya",
+                        "priority_score": 76,
+                        "pathways": [
+                            {
+                                "domain_id": "transport_mobility",
+                                "domain": "Transportation & Mobility",
+                                "node_id": "logistics",
+                                "node": "Local Logistics",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "data_collection",
+                                "node": "Data Collection",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "health_medical_access",
+                                "domain": "Health & Medical Access",
+                                "node_id": "health_screening",
+                                "node": "Screening & Diagnosis",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "productive_tool",
+                                "node": "Productive Tool",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "prototyping",
+                                "node": "Prototyping",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "44713aec8da0928c0b5702ff49099458",
+                        "title": "The Uphill Trust Compost Toilet Project",
+                        "country": "Uganda",
+                        "priority_score": 76,
+                        "pathways": [
+                            {
+                                "domain_id": "water_management",
+                                "domain": "Water Management",
+                                "node_id": "water_sanitation",
+                                "node": "WASH & Sanitation",
+                                "match": "exact",
+                                "confidence": 1.0,
+                                "evidence": [
+                                    "category",
+                                    "narrative",
+                                    "process",
+                                    "title"
+                                ]
+                            },
+                            {
+                                "domain_id": "construction_shelter",
+                                "domain": "Construction & Shelter",
+                                "node_id": "water_sanitation_infrastructure",
+                                "node": "Water & Sanitation Infrastructure",
+                                "match": "exact",
+                                "confidence": 1.0,
+                                "evidence": [
+                                    "category",
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "digital_transformation_ai",
+                                "domain": "Digital Transformation & AI",
+                                "node_id": "ai_automation",
+                                "node": "AI & Automation",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "collection",
+                                "node": "Collection",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "reuse_circularity",
+                                "node": "Reuse & Circularity",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "agriculture_food_security",
+                                "domain": "Agriculture & Food Security",
+                                "node_id": "soil_management",
+                                "node": "Soil Management",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "environment_circular_economy",
+                                "domain": "Environment & Circular Economy",
+                                "node_id": "treatment_processing",
+                                "node": "Treatment & Processing",
+                                "match": "heuristic",
+                                "confidence": 0.72,
+                                "evidence": [
+                                    "narrative",
+                                    "process"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "adaptation",
+                                "node": "Adaptation",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "construction_shelter",
+                                "domain": "Construction & Shelter",
+                                "node_id": "construction",
+                                "node": "Construction",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "education_communication",
+                                "domain": "Education & Communication",
+                                "node_id": "learning_access",
+                                "node": "Learning Access",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "local_material_inputs",
+                                "node": "Local Inputs",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "health_medical_access",
+                                "domain": "Health & Medical Access",
+                                "node_id": "prevention_hygiene",
+                                "node": "Prevention & Hygiene",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "productive_tool",
+                                "node": "Productive Tool",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "tools_manufacturing",
+                                "domain": "Tools & Manufacturing",
+                                "node_id": "repair_maintenance",
+                                "node": "Repair & Maintenance",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            },
+                            {
+                                "domain_id": "peace_community_resilience",
+                                "domain": "Peace & Community Resilience",
+                                "node_id": "trust_relationships",
+                                "node": "Trust & Relationships",
+                                "match": "heuristic",
+                                "confidence": 0.68,
+                                "evidence": [
+                                    "narrative"
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "total_with_pathway_evidence": 455
+            },
+            "evidence": {
+                "observed_matches": 319,
+                "inferred_matches": 2943
+            },
+            "system_pathways": [
+                {
+                    "domain_id": "digital_transformation_ai",
+                    "domain": "Digital Transformation & AI",
+                    "mapped_records": 374,
+                    "nodes_with_evidence": 5,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "ai_automation",
+                            "node": "AI & Automation",
+                            "stage": "Intelligence",
+                            "observed": 0,
+                            "inferred": 361,
+                            "mapped_records": 361
+                        },
+                        {
+                            "node_id": "data_collection",
+                            "node": "Data Collection",
+                            "stage": "Data",
+                            "observed": 0,
+                            "inferred": 19,
+                            "mapped_records": 19
+                        },
+                        {
+                            "node_id": "digital_tools",
+                            "node": "Digital Tools",
+                            "stage": "Tools",
+                            "observed": 0,
+                            "inferred": 19,
+                            "mapped_records": 19
+                        },
+                        {
+                            "node_id": "digital_access_connectivity",
+                            "node": "Digital Access",
+                            "stage": "Access",
+                            "observed": 0,
+                            "inferred": 9,
+                            "mapped_records": 9
+                        },
+                        {
+                            "node_id": "decision_support",
+                            "node": "Decision Support",
+                            "stage": "Decision",
+                            "observed": 0,
+                            "inferred": 7,
+                            "mapped_records": 7
+                        },
+                        {
+                            "node_id": "digital_service",
+                            "node": "Digital Public & Community Service",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "digital_service",
+                            "node": "Digital Public & Community Service",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "tools_manufacturing",
+                    "domain": "Tools & Manufacturing",
+                    "mapped_records": 280,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "productive_tool",
+                            "node": "Productive Tool",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 175,
+                            "mapped_records": 175
+                        },
+                        {
+                            "node_id": "adaptation",
+                            "node": "Adaptation",
+                            "stage": "Innovation",
+                            "observed": 17,
+                            "inferred": 66,
+                            "mapped_records": 83
+                        },
+                        {
+                            "node_id": "local_material_inputs",
+                            "node": "Local Inputs",
+                            "stage": "Inputs",
+                            "observed": 0,
+                            "inferred": 71,
+                            "mapped_records": 71
+                        },
+                        {
+                            "node_id": "prototyping",
+                            "node": "Prototyping",
+                            "stage": "Testing",
+                            "observed": 0,
+                            "inferred": 62,
+                            "mapped_records": 62
+                        },
+                        {
+                            "node_id": "repair_maintenance",
+                            "node": "Repair & Maintenance",
+                            "stage": "Continuity",
+                            "observed": 1,
+                            "inferred": 48,
+                            "mapped_records": 49
+                        },
+                        {
+                            "node_id": "fabrication",
+                            "node": "Fabrication",
+                            "stage": "Making",
+                            "observed": 1,
+                            "inferred": 31,
+                            "mapped_records": 32
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "construction_shelter",
+                    "domain": "Construction & Shelter",
+                    "mapped_records": 203,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "construction",
+                            "node": "Construction",
+                            "stage": "Build",
+                            "observed": 43,
+                            "inferred": 75,
+                            "mapped_records": 118
+                        },
+                        {
+                            "node_id": "local_materials",
+                            "node": "Local Materials",
+                            "stage": "Inputs",
+                            "observed": 0,
+                            "inferred": 80,
+                            "mapped_records": 80
+                        },
+                        {
+                            "node_id": "water_sanitation_infrastructure",
+                            "node": "Water & Sanitation Infrastructure",
+                            "stage": "Services",
+                            "observed": 42,
+                            "inferred": 19,
+                            "mapped_records": 61
+                        },
+                        {
+                            "node_id": "habitable_shelter",
+                            "node": "Habitable Shelter",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 41,
+                            "mapped_records": 41
+                        },
+                        {
+                            "node_id": "resilience_safety",
+                            "node": "Resilience & Safety",
+                            "stage": "Protection",
+                            "observed": 1,
+                            "inferred": 23,
+                            "mapped_records": 24
+                        },
+                        {
+                            "node_id": "design_adaptation",
+                            "node": "Design & Adaptation",
+                            "stage": "Design",
+                            "observed": 0,
+                            "inferred": 9,
+                            "mapped_records": 9
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "energy_access",
+                    "domain": "Energy Access",
+                    "mapped_records": 195,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "productive_energy_use",
+                            "node": "Productive Energy Use",
+                            "stage": "Use",
+                            "observed": 4,
+                            "inferred": 97,
+                            "mapped_records": 101
+                        },
+                        {
+                            "node_id": "energy_resources",
+                            "node": "Energy Resources",
+                            "stage": "Source",
+                            "observed": 4,
+                            "inferred": 96,
+                            "mapped_records": 100
+                        },
+                        {
+                            "node_id": "energy_generation",
+                            "node": "Energy Generation",
+                            "stage": "Generation",
+                            "observed": 4,
+                            "inferred": 68,
+                            "mapped_records": 72
+                        },
+                        {
+                            "node_id": "energy_distribution",
+                            "node": "Energy Distribution",
+                            "stage": "Access",
+                            "observed": 4,
+                            "inferred": 54,
+                            "mapped_records": 58
+                        },
+                        {
+                            "node_id": "energy_conversion",
+                            "node": "Energy Conversion",
+                            "stage": "Conversion",
+                            "observed": 4,
+                            "inferred": 27,
+                            "mapped_records": 31
+                        },
+                        {
+                            "node_id": "energy_storage",
+                            "node": "Energy Storage",
+                            "stage": "Storage",
+                            "observed": 4,
+                            "inferred": 23,
+                            "mapped_records": 27
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "water_management",
+                    "domain": "Water Management",
+                    "mapped_records": 159,
+                    "nodes_with_evidence": 10,
+                    "total_nodes": 10,
+                    "top_nodes": [
+                        {
+                            "node_id": "water_sanitation",
+                            "node": "WASH & Sanitation",
+                            "stage": "Use",
+                            "observed": 42,
+                            "inferred": 20,
+                            "mapped_records": 62
+                        },
+                        {
+                            "node_id": "water_purification",
+                            "node": "Water Purification",
+                            "stage": "Treatment",
+                            "observed": 7,
+                            "inferred": 40,
+                            "mapped_records": 47
+                        },
+                        {
+                            "node_id": "wastewater_management",
+                            "node": "Wastewater Management",
+                            "stage": "Post-use",
+                            "observed": 25,
+                            "inferred": 8,
+                            "mapped_records": 33
+                        },
+                        {
+                            "node_id": "water_distribution",
+                            "node": "Water Distribution",
+                            "stage": "Supply",
+                            "observed": 0,
+                            "inferred": 30,
+                            "mapped_records": 30
+                        },
+                        {
+                            "node_id": "water_reuse",
+                            "node": "Water Reuse",
+                            "stage": "Post-use",
+                            "observed": 16,
+                            "inferred": 5,
+                            "mapped_records": 21
+                        },
+                        {
+                            "node_id": "water_storage",
+                            "node": "Water Storage",
+                            "stage": "Supply",
+                            "observed": 0,
+                            "inferred": 18,
+                            "mapped_records": 18
+                        },
+                        {
+                            "node_id": "water_conservation",
+                            "node": "Water Conservation",
+                            "stage": "Source",
+                            "observed": 14,
+                            "inferred": 3,
+                            "mapped_records": 17
+                        },
+                        {
+                            "node_id": "water_harvesting",
+                            "node": "Water Harvesting",
+                            "stage": "Supply",
+                            "observed": 2,
+                            "inferred": 11,
+                            "mapped_records": 13
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "agriculture_food_security",
+                    "domain": "Agriculture & Food Security",
+                    "mapped_records": 157,
+                    "nodes_with_evidence": 7,
+                    "total_nodes": 7,
+                    "top_nodes": [
+                        {
+                            "node_id": "harvest_postharvest",
+                            "node": "Harvest & Post-Harvest",
+                            "stage": "Processing",
+                            "observed": 0,
+                            "inferred": 67,
+                            "mapped_records": 67
+                        },
+                        {
+                            "node_id": "cultivation",
+                            "node": "Cultivation",
+                            "stage": "Production",
+                            "observed": 0,
+                            "inferred": 41,
+                            "mapped_records": 41
+                        },
+                        {
+                            "node_id": "soil_management",
+                            "node": "Soil Management",
+                            "stage": "Foundation",
+                            "observed": 0,
+                            "inferred": 40,
+                            "mapped_records": 40
+                        },
+                        {
+                            "node_id": "water_for_agriculture",
+                            "node": "Agricultural Water",
+                            "stage": "Production",
+                            "observed": 0,
+                            "inferred": 31,
+                            "mapped_records": 31
+                        },
+                        {
+                            "node_id": "food_processing",
+                            "node": "Food Processing",
+                            "stage": "Value Addition",
+                            "observed": 9,
+                            "inferred": 22,
+                            "mapped_records": 31
+                        },
+                        {
+                            "node_id": "food_access",
+                            "node": "Food Access",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 17,
+                            "mapped_records": 17
+                        },
+                        {
+                            "node_id": "seed_systems",
+                            "node": "Seed Systems",
+                            "stage": "Inputs",
+                            "observed": 0,
+                            "inferred": 3,
+                            "mapped_records": 3
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "health_medical_access",
+                    "domain": "Health & Medical Access",
+                    "mapped_records": 145,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "referral_logistics",
+                            "node": "Referral & Logistics",
+                            "stage": "Continuity",
+                            "observed": 1,
+                            "inferred": 51,
+                            "mapped_records": 52
+                        },
+                        {
+                            "node_id": "care_delivery",
+                            "node": "Care Delivery",
+                            "stage": "Treatment",
+                            "observed": 0,
+                            "inferred": 36,
+                            "mapped_records": 36
+                        },
+                        {
+                            "node_id": "health_screening",
+                            "node": "Screening & Diagnosis",
+                            "stage": "Detection",
+                            "observed": 0,
+                            "inferred": 36,
+                            "mapped_records": 36
+                        },
+                        {
+                            "node_id": "prevention_hygiene",
+                            "node": "Prevention & Hygiene",
+                            "stage": "Prevention",
+                            "observed": 0,
+                            "inferred": 34,
+                            "mapped_records": 34
+                        },
+                        {
+                            "node_id": "medical_tools",
+                            "node": "Medical Tools",
+                            "stage": "Access",
+                            "observed": 0,
+                            "inferred": 30,
+                            "mapped_records": 30
+                        },
+                        {
+                            "node_id": "rehabilitation_support",
+                            "node": "Rehabilitation & Support",
+                            "stage": "Recovery",
+                            "observed": 0,
+                            "inferred": 22,
+                            "mapped_records": 22
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "environment_circular_economy",
+                    "domain": "Environment & Circular Economy",
+                    "mapped_records": 137,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "reuse_circularity",
+                            "node": "Reuse & Circularity",
+                            "stage": "Reuse",
+                            "observed": 0,
+                            "inferred": 70,
+                            "mapped_records": 70
+                        },
+                        {
+                            "node_id": "treatment_processing",
+                            "node": "Treatment & Processing",
+                            "stage": "Treatment",
+                            "observed": 0,
+                            "inferred": 64,
+                            "mapped_records": 64
+                        },
+                        {
+                            "node_id": "collection",
+                            "node": "Collection",
+                            "stage": "Collection",
+                            "observed": 0,
+                            "inferred": 60,
+                            "mapped_records": 60
+                        },
+                        {
+                            "node_id": "sorting_recovery",
+                            "node": "Sorting & Recovery",
+                            "stage": "Recovery",
+                            "observed": 0,
+                            "inferred": 32,
+                            "mapped_records": 32
+                        },
+                        {
+                            "node_id": "ecosystem_restoration",
+                            "node": "Ecosystem Restoration",
+                            "stage": "Outcome",
+                            "observed": 1,
+                            "inferred": 21,
+                            "mapped_records": 22
+                        },
+                        {
+                            "node_id": "prevention_reduction",
+                            "node": "Prevention & Reduction",
+                            "stage": "Prevention",
+                            "observed": 0,
+                            "inferred": 5,
+                            "mapped_records": 5
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "livelihoods_employment",
+                    "domain": "Livelihoods & Employment",
+                    "mapped_records": 133,
+                    "nodes_with_evidence": 5,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "productive_assets",
+                            "node": "Productive Assets",
+                            "stage": "Inputs",
+                            "observed": 0,
+                            "inferred": 77,
+                            "mapped_records": 77
+                        },
+                        {
+                            "node_id": "market_access",
+                            "node": "Market Access",
+                            "stage": "Market",
+                            "observed": 0,
+                            "inferred": 33,
+                            "mapped_records": 33
+                        },
+                        {
+                            "node_id": "income_generation",
+                            "node": "Income Generation",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 20,
+                            "mapped_records": 20
+                        },
+                        {
+                            "node_id": "microenterprise",
+                            "node": "Microenterprise",
+                            "stage": "Enterprise",
+                            "observed": 0,
+                            "inferred": 19,
+                            "mapped_records": 19
+                        },
+                        {
+                            "node_id": "skills_development",
+                            "node": "Skills Development",
+                            "stage": "Foundation",
+                            "observed": 0,
+                            "inferred": 1,
+                            "mapped_records": 1
+                        },
+                        {
+                            "node_id": "livelihood_resilience",
+                            "node": "Livelihood Resilience",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "livelihood_resilience",
+                            "node": "Livelihood Resilience",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "finance_social_innovation",
+                    "domain": "Finance & Social Innovation",
+                    "mapped_records": 91,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "community_finance",
+                            "node": "Community Finance",
+                            "stage": "Finance",
+                            "observed": 10,
+                            "inferred": 25,
+                            "mapped_records": 35
+                        },
+                        {
+                            "node_id": "local_organization",
+                            "node": "Local Organization",
+                            "stage": "Foundation",
+                            "observed": 0,
+                            "inferred": 31,
+                            "mapped_records": 31
+                        },
+                        {
+                            "node_id": "social_enterprise",
+                            "node": "Social Enterprise",
+                            "stage": "Enterprise",
+                            "observed": 7,
+                            "inferred": 17,
+                            "mapped_records": 24
+                        },
+                        {
+                            "node_id": "collective_action",
+                            "node": "Collective Action",
+                            "stage": "Action",
+                            "observed": 0,
+                            "inferred": 14,
+                            "mapped_records": 14
+                        },
+                        {
+                            "node_id": "digital_access",
+                            "node": "Digital Access",
+                            "stage": "Access",
+                            "observed": 0,
+                            "inferred": 13,
+                            "mapped_records": 13
+                        },
+                        {
+                            "node_id": "community_resilience",
+                            "node": "Community Resilience",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 11,
+                            "mapped_records": 11
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "education_communication",
+                    "domain": "Education & Communication",
+                    "mapped_records": 90,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "learning_outcomes",
+                            "node": "Learning Outcomes",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 32,
+                            "mapped_records": 32
+                        },
+                        {
+                            "node_id": "teaching_support",
+                            "node": "Teaching Support",
+                            "stage": "Practice",
+                            "observed": 0,
+                            "inferred": 28,
+                            "mapped_records": 28
+                        },
+                        {
+                            "node_id": "communication",
+                            "node": "Communication",
+                            "stage": "Connection",
+                            "observed": 13,
+                            "inferred": 7,
+                            "mapped_records": 20
+                        },
+                        {
+                            "node_id": "learning_tools",
+                            "node": "Learning Tools",
+                            "stage": "Tools",
+                            "observed": 0,
+                            "inferred": 11,
+                            "mapped_records": 11
+                        },
+                        {
+                            "node_id": "knowledge_sharing",
+                            "node": "Knowledge Sharing",
+                            "stage": "Knowledge",
+                            "observed": 0,
+                            "inferred": 9,
+                            "mapped_records": 9
+                        },
+                        {
+                            "node_id": "learning_access",
+                            "node": "Learning Access",
+                            "stage": "Access",
+                            "observed": 0,
+                            "inferred": 2,
+                            "mapped_records": 2
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "urban_community_systems",
+                    "domain": "Urban & Community Systems",
+                    "mapped_records": 74,
+                    "nodes_with_evidence": 3,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "urban_services",
+                            "node": "Urban Services",
+                            "stage": "Services",
+                            "observed": 0,
+                            "inferred": 38,
+                            "mapped_records": 38
+                        },
+                        {
+                            "node_id": "local_mobility",
+                            "node": "Local Mobility",
+                            "stage": "Mobility",
+                            "observed": 6,
+                            "inferred": 29,
+                            "mapped_records": 35
+                        },
+                        {
+                            "node_id": "public_space",
+                            "node": "Public Space",
+                            "stage": "Infrastructure",
+                            "observed": 0,
+                            "inferred": 7,
+                            "mapped_records": 7
+                        },
+                        {
+                            "node_id": "community_diagnosis",
+                            "node": "Community Diagnosis",
+                            "stage": "Assessment",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "inclusive_community_outcome",
+                            "node": "Inclusive Community Outcome",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "neighborhood_resilience",
+                            "node": "Neighborhood Resilience",
+                            "stage": "Resilience",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "community_diagnosis",
+                            "node": "Community Diagnosis",
+                            "stage": "Assessment",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "inclusive_community_outcome",
+                            "node": "Inclusive Community Outcome",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "neighborhood_resilience",
+                            "node": "Neighborhood Resilience",
+                            "stage": "Resilience",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "transport_mobility",
+                    "domain": "Transportation & Mobility",
+                    "mapped_records": 66,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "logistics",
+                            "node": "Local Logistics",
+                            "stage": "Movement",
+                            "observed": 1,
+                            "inferred": 26,
+                            "mapped_records": 27
+                        },
+                        {
+                            "node_id": "mobility_tools",
+                            "node": "Mobility Tools",
+                            "stage": "Equipment",
+                            "observed": 6,
+                            "inferred": 14,
+                            "mapped_records": 20
+                        },
+                        {
+                            "node_id": "accessibility",
+                            "node": "Accessibility",
+                            "stage": "Inclusion",
+                            "observed": 0,
+                            "inferred": 19,
+                            "mapped_records": 19
+                        },
+                        {
+                            "node_id": "mobility_need",
+                            "node": "Mobility Need",
+                            "stage": "Demand",
+                            "observed": 6,
+                            "inferred": 7,
+                            "mapped_records": 13
+                        },
+                        {
+                            "node_id": "vehicle_adaptation",
+                            "node": "Vehicle Adaptation",
+                            "stage": "Design",
+                            "observed": 0,
+                            "inferred": 10,
+                            "mapped_records": 10
+                        },
+                        {
+                            "node_id": "mobility_outcome",
+                            "node": "Mobility Outcome",
+                            "stage": "Outcome",
+                            "observed": 6,
+                            "inferred": 0,
+                            "mapped_records": 6
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "governance_public_services",
+                    "domain": "Governance & Public Services",
+                    "mapped_records": 27,
+                    "nodes_with_evidence": 3,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "accountability",
+                            "node": "Accountability",
+                            "stage": "Oversight",
+                            "observed": 0,
+                            "inferred": 23,
+                            "mapped_records": 23
+                        },
+                        {
+                            "node_id": "participatory_governance",
+                            "node": "Participation",
+                            "stage": "Participation",
+                            "observed": 0,
+                            "inferred": 2,
+                            "mapped_records": 2
+                        },
+                        {
+                            "node_id": "service_delivery",
+                            "node": "Service Delivery",
+                            "stage": "Delivery",
+                            "observed": 0,
+                            "inferred": 2,
+                            "mapped_records": 2
+                        },
+                        {
+                            "node_id": "feedback_adaptation",
+                            "node": "Feedback & Adaptation",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "needs_assessment",
+                            "node": "Needs Assessment",
+                            "stage": "Assessment",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "policy_implementation",
+                            "node": "Policy Implementation",
+                            "stage": "Implementation",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "feedback_adaptation",
+                            "node": "Feedback & Adaptation",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "needs_assessment",
+                            "node": "Needs Assessment",
+                            "stage": "Assessment",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "policy_implementation",
+                            "node": "Policy Implementation",
+                            "stage": "Implementation",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "social_inclusion_accessibility",
+                    "domain": "Social Inclusion & Accessibility",
+                    "mapped_records": 24,
+                    "nodes_with_evidence": 4,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "assistive_solutions",
+                            "node": "Assistive Solutions",
+                            "stage": "Tools",
+                            "observed": 0,
+                            "inferred": 18,
+                            "mapped_records": 18
+                        },
+                        {
+                            "node_id": "independent_access",
+                            "node": "Independent Access",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 11,
+                            "mapped_records": 11
+                        },
+                        {
+                            "node_id": "barrier_assessment",
+                            "node": "Barrier Assessment",
+                            "stage": "Assessment",
+                            "observed": 0,
+                            "inferred": 1,
+                            "mapped_records": 1
+                        },
+                        {
+                            "node_id": "participation",
+                            "node": "Participation",
+                            "stage": "Participation",
+                            "observed": 0,
+                            "inferred": 1,
+                            "mapped_records": 1
+                        },
+                        {
+                            "node_id": "inclusive_design",
+                            "node": "Inclusive Design",
+                            "stage": "Design",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "inclusive_services",
+                            "node": "Inclusive Services",
+                            "stage": "Services",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "inclusive_design",
+                            "node": "Inclusive Design",
+                            "stage": "Design",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "inclusive_services",
+                            "node": "Inclusive Services",
+                            "stage": "Services",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "peace_community_resilience",
+                    "domain": "Peace & Community Resilience",
+                    "mapped_records": 23,
+                    "nodes_with_evidence": 5,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "community_resilience",
+                            "node": "Community Resilience",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 11,
+                            "mapped_records": 11
+                        },
+                        {
+                            "node_id": "trust_relationships",
+                            "node": "Trust & Relationships",
+                            "stage": "Foundation",
+                            "observed": 0,
+                            "inferred": 9,
+                            "mapped_records": 9
+                        },
+                        {
+                            "node_id": "dialogue_mediation",
+                            "node": "Dialogue & Mediation",
+                            "stage": "Dialogue",
+                            "observed": 2,
+                            "inferred": 1,
+                            "mapped_records": 3
+                        },
+                        {
+                            "node_id": "social_cohesion",
+                            "node": "Social Cohesion",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 3,
+                            "mapped_records": 3
+                        },
+                        {
+                            "node_id": "collective_problem_solving",
+                            "node": "Collective Problem Solving",
+                            "stage": "Collaboration",
+                            "observed": 0,
+                            "inferred": 1,
+                            "mapped_records": 1
+                        },
+                        {
+                            "node_id": "conflict_sensitive_action",
+                            "node": "Conflict-Sensitive Action",
+                            "stage": "Action",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "conflict_sensitive_action",
+                            "node": "Conflict-Sensitive Action",
+                            "stage": "Action",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "biodiversity_ecosystem_restoration",
+                    "domain": "Biodiversity & Ecosystem Restoration",
+                    "mapped_records": 22,
+                    "nodes_with_evidence": 4,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "restoration",
+                            "node": "Ecosystem Restoration",
+                            "stage": "Restoration",
+                            "observed": 1,
+                            "inferred": 13,
+                            "mapped_records": 14
+                        },
+                        {
+                            "node_id": "conservation_protection",
+                            "node": "Conservation & Protection",
+                            "stage": "Protection",
+                            "observed": 5,
+                            "inferred": 4,
+                            "mapped_records": 9
+                        },
+                        {
+                            "node_id": "biodiversity_mapping",
+                            "node": "Biodiversity Mapping",
+                            "stage": "Knowledge",
+                            "observed": 1,
+                            "inferred": 0,
+                            "mapped_records": 1
+                        },
+                        {
+                            "node_id": "species_recovery",
+                            "node": "Species Recovery",
+                            "stage": "Recovery",
+                            "observed": 0,
+                            "inferred": 1,
+                            "mapped_records": 1
+                        },
+                        {
+                            "node_id": "ecosystem_stewardship",
+                            "node": "Community Stewardship",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "habitat_management",
+                            "node": "Habitat Management",
+                            "stage": "Management",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "ecosystem_stewardship",
+                            "node": "Community Stewardship",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "habitat_management",
+                            "node": "Habitat Management",
+                            "stage": "Management",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "climate_adaptation_disaster_resilience",
+                    "domain": "Climate Adaptation & Disaster Resilience",
+                    "mapped_records": 19,
+                    "nodes_with_evidence": 6,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "recovery_resilience",
+                            "node": "Recovery & Resilience",
+                            "stage": "Recovery",
+                            "observed": 0,
+                            "inferred": 6,
+                            "mapped_records": 6
+                        },
+                        {
+                            "node_id": "early_warning",
+                            "node": "Early Warning",
+                            "stage": "Preparedness",
+                            "observed": 0,
+                            "inferred": 5,
+                            "mapped_records": 5
+                        },
+                        {
+                            "node_id": "emergency_response",
+                            "node": "Emergency Response",
+                            "stage": "Response",
+                            "observed": 0,
+                            "inferred": 5,
+                            "mapped_records": 5
+                        },
+                        {
+                            "node_id": "preparedness",
+                            "node": "Preparedness",
+                            "stage": "Preparedness",
+                            "observed": 1,
+                            "inferred": 2,
+                            "mapped_records": 3
+                        },
+                        {
+                            "node_id": "climate_risk_assessment",
+                            "node": "Risk Assessment",
+                            "stage": "Assessment",
+                            "observed": 0,
+                            "inferred": 2,
+                            "mapped_records": 2
+                        },
+                        {
+                            "node_id": "local_adaptation",
+                            "node": "Local Adaptation",
+                            "stage": "Adaptation",
+                            "observed": 0,
+                            "inferred": 1,
+                            "mapped_records": 1
+                        }
+                    ],
+                    "evidence_gaps": []
+                },
+                {
+                    "domain_id": "marine_coastal_systems",
+                    "domain": "Marine & Coastal Systems",
+                    "mapped_records": 13,
+                    "nodes_with_evidence": 3,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "mangrove_restoration",
+                            "node": "Mangrove Restoration",
+                            "stage": "Restoration",
+                            "observed": 0,
+                            "inferred": 9,
+                            "mapped_records": 9
+                        },
+                        {
+                            "node_id": "sustainable_fisheries",
+                            "node": "Sustainable Fisheries",
+                            "stage": "Livelihood",
+                            "observed": 2,
+                            "inferred": 1,
+                            "mapped_records": 3
+                        },
+                        {
+                            "node_id": "coastal_protection",
+                            "node": "Coastal Protection",
+                            "stage": "Protection",
+                            "observed": 0,
+                            "inferred": 1,
+                            "mapped_records": 1
+                        },
+                        {
+                            "node_id": "blue_carbon",
+                            "node": "Blue Carbon",
+                            "stage": "Climate",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "coastal_livelihoods",
+                            "node": "Coastal Livelihoods",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "coastal_monitoring",
+                            "node": "Coastal Monitoring",
+                            "stage": "Knowledge",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "blue_carbon",
+                            "node": "Blue Carbon",
+                            "stage": "Climate",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "coastal_livelihoods",
+                            "node": "Coastal Livelihoods",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "coastal_monitoring",
+                            "node": "Coastal Monitoring",
+                            "stage": "Knowledge",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                },
+                {
+                    "domain_id": "culture_heritage",
+                    "domain": "Culture & Heritage",
+                    "mapped_records": 12,
+                    "nodes_with_evidence": 3,
+                    "total_nodes": 6,
+                    "top_nodes": [
+                        {
+                            "node_id": "living_heritage",
+                            "node": "Living Heritage",
+                            "stage": "Knowledge",
+                            "observed": 0,
+                            "inferred": 8,
+                            "mapped_records": 8
+                        },
+                        {
+                            "node_id": "documentation",
+                            "node": "Documentation",
+                            "stage": "Documentation",
+                            "observed": 0,
+                            "inferred": 2,
+                            "mapped_records": 2
+                        },
+                        {
+                            "node_id": "safeguarding",
+                            "node": "Safeguarding",
+                            "stage": "Safeguarding",
+                            "observed": 0,
+                            "inferred": 2,
+                            "mapped_records": 2
+                        },
+                        {
+                            "node_id": "cultural_continuity",
+                            "node": "Cultural Continuity",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "cultural_enterprise",
+                            "node": "Cultural Enterprise",
+                            "stage": "Enterprise",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "knowledge_transmission",
+                            "node": "Knowledge Transmission",
+                            "stage": "Transmission",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ],
+                    "evidence_gaps": [
+                        {
+                            "node_id": "cultural_continuity",
+                            "node": "Cultural Continuity",
+                            "stage": "Outcome",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "cultural_enterprise",
+                            "node": "Cultural Enterprise",
+                            "stage": "Enterprise",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        },
+                        {
+                            "node_id": "knowledge_transmission",
+                            "node": "Knowledge Transmission",
+                            "stage": "Transmission",
+                            "observed": 0,
+                            "inferred": 0,
+                            "mapped_records": 0
+                        }
+                    ]
+                }
+            ],
+            "policy_relevance": [
+                {
+                    "issue": "Informal Waste Sector Formalization",
+                    "evidence_basis": "High concentration of evidence in Environment & Circular Economy (137 records) and Livelihoods (133 records).",
+                    "linked_pathways": [
+                        "environment_circular_economy",
+                        "livelihoods_employment"
+                    ],
+                    "policy_relevance": "Formalizing waste pickers through digital tools (KOLEKT) and ergonomic equipment (Reclaimer Trolleys) reduces municipal costs.",
+                    "confidence": "high"
+                },
+                {
+                    "issue": "Decentralized Energy Safety",
+                    "evidence_basis": "High risk scores (7-9) in 40% of energy generation records.",
+                    "linked_pathways": [
+                        "energy_access"
+                    ],
+                    "policy_relevance": "Lack of safety standards for DIY biogas and micro-hydro poses public safety risks in residential areas.",
+                    "confidence": "medium"
+                }
+            ],
+            "stakeholders": [
+                {
+                    "group": "Coastal communities & marine practitioners",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "coastal"
+                    ],
+                    "relevant_pathways": [
+                        "Blue Carbon",
+                        "Coastal Livelihoods",
+                        "Coastal Monitoring",
+                        "Coastal Protection",
+                        "Ecosystem Restoration",
+                        "Mangrove Restoration",
+                        "Sustainable Fisheries"
+                    ]
+                },
+                {
+                    "group": "Communities & local organizations",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "community"
+                    ],
+                    "relevant_pathways": [
+                        "Accessibility",
+                        "Accountability",
+                        "Agricultural Water",
+                        "Assistive Solutions",
+                        "Barrier Assessment",
+                        "Biodiversity Mapping",
+                        "Care Delivery",
+                        "Coastal Livelihoods",
+                        "Coastal Monitoring",
+                        "Collection",
+                        "Collective Action",
+                        "Collective Problem Solving"
+                    ]
+                },
+                {
+                    "group": "Conservation actors & site managers",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "protected_area"
+                    ],
+                    "relevant_pathways": [
+                        "Biodiversity Mapping",
+                        "Blue Carbon",
+                        "Conservation & Protection",
+                        "Habitat Management",
+                        "Species Recovery"
+                    ]
+                },
+                {
+                    "group": "Cooperatives & producer organizations",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "cooperative"
+                    ],
+                    "relevant_pathways": [
+                        "Agricultural Water",
+                        "Collective Action",
+                        "Collective Problem Solving",
+                        "Community Finance",
+                        "Community Resilience",
+                        "Community Stewardship",
+                        "Cultivation",
+                        "Digital Access",
+                        "Food Access",
+                        "Food Processing",
+                        "Harvest & Post-Harvest",
+                        "Local Organization"
+                    ]
+                },
+                {
+                    "group": "Cultural institutions & custodians",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "cultural_institution"
+                    ],
+                    "relevant_pathways": [
+                        "Documentation",
+                        "Safeguarding"
+                    ]
+                },
+                {
+                    "group": "Cultural practitioners & custodians",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "cultural_group"
+                    ],
+                    "relevant_pathways": [
+                        "Cultural Continuity",
+                        "Living Heritage"
+                    ]
+                },
+                {
+                    "group": "Emergency, humanitarian & response actors",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "emergency_response"
+                    ],
+                    "relevant_pathways": [
+                        "Emergency Response"
+                    ]
+                },
+                {
+                    "group": "Farmers & producer groups",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "farm",
+                        "smallholder_farm"
+                    ],
+                    "relevant_pathways": [
+                        "Adaptation",
+                        "Agricultural Water",
+                        "Cultivation",
+                        "Fabrication",
+                        "Food Access",
+                        "Food Processing",
+                        "Habitat Management",
+                        "Harvest & Post-Harvest",
+                        "Local Adaptation",
+                        "Local Inputs",
+                        "Productive Assets",
+                        "Productive Tool"
+                    ]
+                },
+                {
+                    "group": "Fishing communities & marine practitioners",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "fishing_community"
+                    ],
+                    "relevant_pathways": [
+                        "Sustainable Fisheries"
+                    ]
+                },
+                {
+                    "group": "Health practitioners & facilities",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "clinic",
+                        "rural_clinic"
+                    ],
+                    "relevant_pathways": [
+                        "Assistive Solutions",
+                        "Care Delivery",
+                        "Medical Tools",
+                        "Prevention & Hygiene",
+                        "Referral & Logistics",
+                        "Rehabilitation & Support",
+                        "Screening & Diagnosis"
+                    ]
+                },
+                {
+                    "group": "Households & end users",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "household",
+                        "rural_household"
+                    ],
+                    "relevant_pathways": [
+                        "Accessibility",
+                        "Assistive Solutions",
+                        "Care Delivery",
+                        "Communication",
+                        "Construction",
+                        "Design & Adaptation",
+                        "Digital Access",
+                        "Energy Conversion",
+                        "Energy Distribution",
+                        "Energy Generation",
+                        "Energy Resources",
+                        "Energy Storage"
+                    ]
+                },
+                {
+                    "group": "Local authorities & public services",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "municipality"
+                    ],
+                    "relevant_pathways": [
+                        "AI & Automation",
+                        "Accessibility",
+                        "Accountability",
+                        "Barrier Assessment",
+                        "Coastal Monitoring",
+                        "Coastal Protection",
+                        "Collection",
+                        "Collective Action",
+                        "Community Diagnosis",
+                        "Community Finance",
+                        "Community Resilience",
+                        "Conflict-Sensitive Action"
+                    ]
+                },
+                {
+                    "group": "Local workshops & technical practitioners",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "local_workshop"
+                    ],
+                    "relevant_pathways": [
+                        "Adaptation",
+                        "Fabrication",
+                        "Local Inputs",
+                        "Productive Tool",
+                        "Prototyping",
+                        "Repair & Maintenance"
+                    ]
+                },
+                {
+                    "group": "Makers, fabricators & technical practitioners",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "maker_space"
+                    ],
+                    "relevant_pathways": [
+                        "Adaptation",
+                        "Fabrication",
+                        "Local Inputs",
+                        "Productive Tool",
+                        "Prototyping",
+                        "Repair & Maintenance"
+                    ]
+                },
+                {
+                    "group": "Public authorities & policymakers",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "government"
+                    ],
+                    "relevant_pathways": [
+                        "Policy Implementation"
+                    ]
+                },
+                {
+                    "group": "Researchers & scientific institutions",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "research_site"
+                    ],
+                    "relevant_pathways": [
+                        "Biodiversity Mapping"
+                    ]
+                },
+                {
+                    "group": "SMEs & local enterprises",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "small_enterprise"
+                    ],
+                    "relevant_pathways": [
+                        "AI & Automation",
+                        "Accessibility",
+                        "Adaptation",
+                        "Coastal Livelihoods",
+                        "Collection",
+                        "Collective Action",
+                        "Community Finance",
+                        "Community Resilience",
+                        "Cultural Enterprise",
+                        "Decision Support",
+                        "Digital Access",
+                        "Digital Tools"
+                    ]
+                },
+                {
+                    "group": "Schools, educators & youth",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "school"
+                    ],
+                    "relevant_pathways": [
+                        "AI & Automation",
+                        "Agricultural Water",
+                        "Assistive Solutions",
+                        "Barrier Assessment",
+                        "Care Delivery",
+                        "Collection",
+                        "Communication",
+                        "Construction",
+                        "Cultivation",
+                        "Data Collection",
+                        "Design & Adaptation",
+                        "Dialogue & Mediation"
+                    ]
+                },
+                {
+                    "group": "Training & capacity-building actors",
+                    "role": "Potential implementation, validation or feedback partner based on pathway context.",
+                    "contexts": [
+                        "training_center"
+                    ],
+                    "relevant_pathways": [
+                        "Communication",
+                        "Knowledge Sharing",
+                        "Learning Access",
+                        "Learning Outcomes",
+                        "Learning Tools",
+                        "Teaching Support"
+                    ]
+                }
+            ],
+            "policy_options": [
+                {
+                    "option_id": "opt-circular-01",
+                    "instrument": "regulation",
+                    "option": "Safety certifications for upcycled construction materials.",
+                    "rationale": "Mitigates fire and toxic off-gassing risks in plastic-bottle and composite-tile housing.",
+                    "linked_evidence": [
+                        "8aba46d4a70bc8036df4df88c42c45dd",
+                        "92943e5d563f9a57673a01afeb97d705"
+                    ],
+                    "linked_pathways": [
+                        "construction_shelter"
+                    ],
+                    "readiness": "ready_for_pilot"
+                },
+                {
+                    "option_id": "opt-fin-02",
+                    "instrument": "funding",
+                    "option": "Matching grants for VSLA collective asset investments.",
+                    "rationale": "Leverages high social capital to transition from micro-loans to productive machinery (e.g., community tractors).",
+                    "linked_evidence": [
+                        "061235d7d1537b9fb53877562f6a1a8f"
+                    ],
+                    "linked_pathways": [
+                        "finance_social_innovation"
+                    ],
+                    "readiness": "emerging"
+                }
+            ],
+            "implementation": [
+                {
+                    "option_id": "opt-circular-01",
+                    "action": "Launch municipal testing centers for 'Jua Kali' manufactured building components.",
+                    "lead_stakeholders": [
+                        "Ministry of Works",
+                        "Artisan Cooperatives",
+                        "Standards Bureaus"
+                    ],
+                    "dependencies": [
+                        "Availability of fire-testing labs",
+                        "Artisan trust in regulatory bodies"
+                    ],
+                    "time_horizon": "medium",
+                    "success_indicators": [
+                        "Number of certified upcycled products",
+                        "Reduction in fire incidents in settlements"
+                    ]
+                }
+            ],
+            "feedback": [
+                {
+                    "indicator": "Pathogen levels in humanure compost",
+                    "source": "Community Health Centers",
+                    "trigger": "Detection of E. coli in garden soil",
+                    "response": "Mandatory retraining on thermophilic temperature management."
+                }
+            ]
+        },
+        "charts": {
+            "innovation_by_region": [
+                {
+                    "region": "Africa",
+                    "count": 68
+                },
+                {
+                    "region": "Asia",
+                    "count": 42
+                },
+                {
+                    "region": "Latin America",
+                    "count": 24
+                },
+                {
+                    "region": "North America/Europe",
+                    "count": 17
+                }
+            ],
+            "risk_distribution": [
+                {
+                    "level": "High",
+                    "count": 18
+                },
+                {
+                    "level": "Medium",
+                    "count": 152
+                },
+                {
+                    "level": "Low",
+                    "count": 285
+                }
+            ],
+            "knowledge_source_trend": [
+                {
+                    "source": "adapted_from_existing",
+                    "count": 58
+                },
+                {
+                    "source": "traditional",
+                    "count": 34
+                },
+                {
+                    "source": "formal_education",
+                    "count": 31
+                },
+                {
+                    "source": "self-taught",
+                    "count": 28
                 }
             ]
         }

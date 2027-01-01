@@ -61375,5 +61375,430 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "50d6b964d62ee6a1a828ae00fa4eb88d",
+        "timestamp": "2027-01-01T05:03:03.339445",
+        "title": "Electric Pedals - Bicycle Powered Cinema",
+        "sources": [
+            "https://www.electricpedals.com/",
+            "https://www.copelandpark.com/business/electric-pedals/",
+            "https://www.electricpedals.com/bicycle-powered-cinema-hire"
+        ],
+        "summary": "A London-based initiative that creates human-powered installations, specifically bicycle-powered cinemas, to promote energy awareness and community engagement through collective electricity generation. The system requires continuous audience participation to function, turning film screenings into interactive events.",
+        "category": [
+            "Renewable Energy",
+            "Community Development",
+            "Sustainable Technology",
+            "Education"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "United Kingdom",
+            "region": "London",
+            "lat": 51.5074456,
+            "lon": -0.1277653
+        },
+        "process": {
+            "how_it_works": "Kinetic energy produced by pedaling stationary bicycles is converted into electrical energy via generators, which is then used to power cinema equipment without the need for batteries or external grid power.",
+            "materials_used": [
+                "Stationary bicycles",
+                "Electric generators",
+                "Power management systems",
+                "Film projectors",
+                "Sound systems"
+            ],
+            "step_by_step": [
+                "Set up a fleet of stationary bicycles connected to electric generators.",
+                "Connect the generators to a central power distribution and regulation unit.",
+                "Link the power unit to a film projector and audio speakers.",
+                "Engage the audience to pedal the bicycles to generate the required wattage.",
+                "Monitor power output to ensure the film continues to play without interruption."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Reduces the carbon footprint of public events and provides a means for cinema and education in off-grid or remote locations like rural Uganda.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "medium",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Physical Injury"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The innovation utilizes human-powered mechanical energy to generate low-voltage electricity for immediate consumption. The primary risks are mechanical in nature, such as potential pinch points in bicycle chains or physical overexertion by participants. It avoids the use of hazardous chemicals, high-capacity batteries, or combustible fuels, making it inherently safe for community use."
+        },
+        "priority_score": 42,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_distribution",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "productive_assets",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "health_medical_access",
+                "node_id": "health_screening",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "education_communication",
+                "node_id": "learning_tools",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "market_access",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "social_inclusion_accessibility",
+                "node_id": "participation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "governance_public_services",
+                "node_id": "participatory_governance",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "water_management",
+                "node_id": "water_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b08f60c7435185af44f6d7c14877aa5c",
+        "timestamp": "2027-01-01T05:03:24.908349",
+        "title": "Nuru Energy POWERCycle and Nuru Lights",
+        "sources": [
+            "https://www.bfi.org/ideation-item/nuru-energy-rural-energy-entrepreneurship/",
+            "https://www.weforum.org/agenda/2013/09/pedal-power-mobile-money-and-the-future-of-innovation/",
+            "https://nuruenergy.com",
+            "https://seed.uno/enterprise-profiles/nuru-energy"
+        ],
+        "summary": "A social enterprise model that utilizes a pedal-powered generator called the POWERCycle to provide clean, affordable LED lighting to off-grid rural communities in Africa and India through a micro-franchise system.",
+        "category": [
+            "Renewable Energy",
+            "Social Entrepreneurship",
+            "Rural Development"
+        ],
+        "innovation_level": "institutional",
+        "location": {
+            "country": "India",
+            "region": "Africa",
+            "lat": 28.588148,
+            "lon": 77.1850384
+        },
+        "process": {
+            "how_it_works": "The POWERCycle uses human-powered pedaling to generate electricity, which is then used to charge specialized portable LED lamps.",
+            "materials_used": [
+                "POWERCycle pedal generator",
+                "Nuru Lights (LED lamps)",
+                "Rechargeable battery packs"
+            ],
+            "step_by_step": [
+                "A village-level entrepreneur sets up a POWERCycle station.",
+                "The entrepreneur pedals the device for 20 minutes.",
+                "The mechanical energy is converted to electricity to fully recharge up to five Nuru Lights.",
+                "Entrepreneurs sell the lights to community members and charge a small fee for subsequent recharges."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Lack of reliable electricity, health hazards and high costs of kerosene lamps, and high CO2 emissions in off-grid areas.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "low",
+            "difficulty": "easy"
+        },
+        "origin": {
+            "knowledge_source": [
+                "formal_education"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 2,
+            "risk_type": [
+                "Mechanical",
+                "Electrical"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "The innovation is inherently low-risk as it utilizes human-powered mechanical energy to charge low-voltage LED lights. It significantly improves safety by replacing hazardous kerosene lamps, which are major fire and respiratory risks. Potential risks are limited to minor mechanical pinch points in the pedal mechanism and standard battery end-of-life disposal."
+        },
+        "priority_score": 52,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_storage",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "microenterprise",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "productive_energy_use",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "finance_social_innovation",
+                "node_id": "social_enterprise",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "636f03883e069cf33d1aa9322f8046c6",
+        "timestamp": "2027-01-01T05:03:40.377999",
+        "title": "Rock the Bike Pedal Power Systems",
+        "sources": [
+            "https://rockthebike.com/",
+            "https://www.rockthebike.com",
+            "https://www.youtube.com/watch?v=WJV5rntzLt8",
+            "https://rockthebike.com/rock-the-bike-has-gone-solar/"
+        ],
+        "summary": "An Oakland-based initiative that designs pedal-powered generators for concerts, emergency backup power during grid failures, and educational tools to demonstrate the relationship between physical effort and energy consumption.",
+        "category": [
+            "Renewable Energy",
+            "Environmental Education",
+            "Emergency Preparedness"
+        ],
+        "innovation_level": "semi-formal",
+        "location": {
+            "country": "USA",
+            "region": "Oakland, California",
+            "lat": 37.8044557,
+            "lon": -122.271356
+        },
+        "process": {
+            "how_it_works": "Kinetic energy from pedaling a bicycle is converted into electrical energy via a generator, which is then regulated to power sound systems, lights, or small appliances.",
+            "materials_used": [
+                "Bicycles",
+                "Generator hubs",
+                "Voltage regulators",
+                "Power inverters",
+                "Batteries",
+                "Stationary bike stands"
+            ],
+            "step_by_step": [
+                "Mount a bicycle to a generator stand or use a custom-built generator bike.",
+                "Connect the pedaling mechanism to an electric motor/generator.",
+                "Pedal to generate a direct current (DC).",
+                "Pass the current through a regulator to maintain a steady voltage.",
+                "Distribute the power to the target device or an inverter for AC power needs."
+            ]
+        },
+        "impact": {
+            "problem_solved": "Provides sustainable event power, emergency electricity during wildfires/blackouts, and tangible energy literacy for students.",
+            "scale": "medium"
+        },
+        "replicability": {
+            "cost_level": "medium",
+            "difficulty": "medium"
+        },
+        "origin": {
+            "knowledge_source": [
+                "adapted_from_existing"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 3,
+            "risk_type": [
+                "Electrical",
+                "Mechanical"
+            ],
+            "safety_level": "high",
+            "needs_intervention": false,
+            "explanation": "Rock the Bike's technology relies on human-scale energy production, which inherently limits the risk of large-scale disasters. The primary hazards involve standard electrical safety (short circuits or battery management if storage is used) and mechanical safety (moving parts like chains and flywheels). Since these systems are designed for public and educational use, they generally incorporate safety shielding and voltage regulation."
+        },
+        "priority_score": 46,
+        "hidden_gem": false,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "climate_adaptation_disaster_resilience",
+                "node_id": "preparedness",
+                "match": "exact",
+                "confidence": 1.0,
+                "evidence": [
+                    "category"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_generation",
+                "match": "heuristic",
+                "confidence": 0.72,
+                "evidence": [
+                    "narrative",
+                    "process"
+                ]
+            },
+            {
+                "domain_id": "digital_transformation_ai",
+                "node_id": "ai_automation",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_conversion",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "energy_access",
+                "node_id": "energy_distribution",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "education_communication",
+                "node_id": "learning_outcomes",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "livelihoods_employment",
+                "node_id": "productive_assets",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            },
+            {
+                "domain_id": "tools_manufacturing",
+                "node_id": "productive_tool",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "narrative"
+                ]
+            }
+        ]
     }
 ]
